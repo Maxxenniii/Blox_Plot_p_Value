@@ -1,0 +1,55 @@
+PS C:\Users\Maxine> & C:/Users/Maxine/AppData/Local/Microsoft/WindowsApps/python3.11.exe c:/Users/Maxine/Downloads/IC/codigos_python/codigos/p_value_teste.py
+ANÁLISE ESTATÍSTICA DOS DADOS DE COMPLEXIDADE E DIVERSIDADE LÉXICA
+======================================================================
+ANÁLISE ESTATÍSTICA - COMPLEXIDADE E DIVERSIDADE LÉXICA
+======================================================================
+======================================================================
+TESTE DE HIPÓTESE - COMPLEXIDADE LÉXICA
+======================================================================
+Complexidade Original:  Média = 5.1700, N = 10
+Complexidade Sintética: Média = 5.5700, N = 10
+Diferença: 0.4000
+
+Teste de Mann-Whitney U:
+Estatística U = 99.0000
+p-value = 0.0001
+
+Nível de significância (α) = 0.05
+DECISÃO: Rejeitamos H0
+CONCLUSÃO: Há evidências estatísticas de que a complexidade léxica sintética é MAIOR que a original
+
+======================================================================
+TESTE DE HIPÓTESE - DIVERSIDADE LÉXICA
+======================================================================
+Diversidade Original:  Média = 0.7300, N = 10
+Diversidade Sintética: Média = 0.6750, N = 10
+Diferença: -0.0550
+
+Teste de Mann-Whitney U:
+Estatística U = 0.0000
+p-value = 0.9999
+
+Nível de significância (α) = 0.05
+DECISÃO: Não rejeitamos H0
+CONCLUSÃO: Não há evidências estatísticas de que a diversidade léxica sintética seja maior que a original
+
+======================================================================
+INTERVALOS DE CONFIANÇA (95%)
+======================================================================
+                  Métrica  Média  IC Inferior  IC Superior  Amplitude IC
+0   Complexidade Original  5.170       5.0743       5.2657        0.1914
+1  Complexidade Sintética  5.570       5.4743       5.6657        0.1914
+2    Diversidade Original  0.730       0.7211       0.7389        0.0178
+3   Diversidade Sintética  0.675       0.6673       0.6827        0.0155
+
+======================================================================
+RESUMO EXECUTIVO
+======================================================================
+Complexidade Léxica:
+  p-value = 0.0001 | Diferença = 0.4000
+Diversidade Léxica:
+  p-value = 0.9999 | Diferença = -0.0550
+
+INTERPRETAÇÃO GERAL (α = 0.05):
+✓ Complexidade sintética é SIGNIFICATIVAMENTE maior que a original
+✗ Diversidade sintética NÃO é significativamente maior que a original
