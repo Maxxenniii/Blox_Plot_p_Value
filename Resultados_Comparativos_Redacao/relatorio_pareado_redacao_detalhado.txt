@@ -1,0 +1,2265 @@
+RELATÓRIO COMPARATIVO PARES POR REDAÇÃO
+============================================================
+
+Total de pares válidos: 204
+
+ESTATÍSTICAS GERAIS:
+------------------------------
+GPT-4-TURBO:
+  Complexidade média: 5.3216
+  Diversidade média: 0.7435
+
+GPT-4-TURBO-ONE-SHOT:
+  Complexidade média: 5.6712
+  Diversidade média: 0.6794
+
+DIFERENÇAS (One-shot - Standard):
+  Complexidade: +0.3495
+  Diversidade: -0.0641
+
+DETALHES DOS PARES POR REDAÇÃO:
+----------------------------------------
+
+PAR 1:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): No primeiro registro escrito da história do Brasil, o escrivão Pero Vaz deCaminha Caminha, ao inform...
+  GPT-4-turbo: C=1.000, D=1.000
+  One-shot:    C=5.437, D=0.731
+  Arquivo sintético: 396_agua-crise-hidrica-e-humana_saida.json
+  Arquivo one-shot:  192_agua-crise-hidrica-e-humana_saida.json
+  Comando sintético: 0 1 2 3 4 5 6 7
+  Comando one-shot:  Desde o início da colonização do Brasil, a abundância de água foi considerada um dos grandes símbolo...
+
+PAR 2:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Sem dúvida nenhuma, a virgindade é um valor moral a ser preservado até o casamento, pois dessa forma...
+  GPT-4-turbo: C=5.763, D=0.763
+  One-shot:    C=5.755, D=0.709
+  Arquivo sintético: 367_ult4657u499_saida.json
+  Arquivo one-shot:  183_ult4657u499_saida.json
+  Comando sintético: O conceito de pureza e castidade até o casamento em diferentes culturas e religiões A influência de ...
+  Comando one-shot:  Durante séculos, a virgindade foi considerada um símbolo de pureza e honra, especialmente em socieda...
+
+PAR 3:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): Hoje, a nossa sociedade ainda vive os reflexos do romantismo do século XIX e isto está-principalmete...
+  GPT-4-turbo: C=5.705, D=0.773
+  One-shot:    C=6.114, D=0.785
+  Arquivo sintético: 452_ult4657u364_saida.json
+  Arquivo one-shot:  227_ult4657u364_saida.json
+  Comando sintético: A influência da mídia na construção de expectativas amorosas irrealistas. O papel da literatura na f...
+  Comando one-shot:  A crescente ocorrência de crimes cometidos em nome do amor expõe a diferença entre afeto, posse e co...
+
+PAR 4:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Étautológico dissertar sobre a liberdade conquistada pelos jovens , especialmente a partir da "décad...
+  GPT-4-turbo: C=5.692, D=0.735
+  One-shot:    C=6.158, D=0.734
+  Arquivo sintético: 354_ult4657u486_saida.json
+  Arquivo one-shot:  170_ult4657u486_saida.json
+  Comando sintético: Ao longo das últimas décadas, houve uma notável transformação nas normas sociais relativas à sexuali...
+  Comando one-shot:  A sociedade contemporânea é marcada pela liberalização das relações, e antigos tabus sobre sexualida...
+
+PAR 5:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): Várias regiões do Brasil estão sofrendo a escassez de água,atingindo que atinge, hoje, quase 46 milh...
+  GPT-4-turbo: C=5.535, D=0.659
+  One-shot:    C=5.484, D=0.704
+  Arquivo sintético: 407_pseudo-cidadao-pseudocidadao_saida.json
+  Arquivo one-shot:  203_pseudo-cidadao-pseudocidadao_saida.json
+  Comando sintético: A gestão dos recursos hídricos no Brasil e o impacto social da escassez de água No cenário atual, di...
+  Comando one-shot:  A água é um recurso natural essencial à sobrevivência humana e ao equilíbrio dos ecossistemas, sendo...
+
+PAR 6:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Como foi sua primeira vez? Domingo a tardeà tarde , reuni-me com um grupo de amigas, conversando sob...
+  GPT-4-turbo: C=5.656, D=0.719
+  One-shot:    C=5.305, D=0.684
+  Arquivo sintético: 370_ult4657u502_saida.json
+  Arquivo one-shot:  186_ult4657u502_saida.json
+  Comando sintético: A vulnerabilidade social e a violação dos direitos humanos de crianças e adolescentes no Brasil. Ref...
+  Comando one-shot:  Em diversas culturas e períodos históricos, a virgindade foi considerada um símbolo de pureza e resp...
+
+PAR 7:
+  Título (Sintético): 
+  Título (One-shot):  Amor com grande diferença de idade: será que isso funciona?
+  Redação (trecho): Na maioria dasvezes um amor é julgado antes mesmo de uma definição, claro que nos tempos de hoje em ...
+  GPT-4-turbo: C=6.565, D=0.871
+  One-shot:    C=5.620, D=0.678
+  Arquivo sintético: 478_ult4657u452_saida.json
+  Arquivo one-shot:  235_ult4657u452_saida.json
+  Comando sintético: Relacionamentos amorosos que envolvem diferenças significativas de idade frequentemente enfrentam ju...
+  Comando one-shot:  Ao longo da história, as relações amorosas foram moldadas por padrões sociais e culturais que determ...
+
+PAR 8:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): Será que o amor leva alguém a matar? Que tipo de amor?O phileo, Eros ou ágape ? Quem mata, ama realm...
+  GPT-4-turbo: C=5.703, D=0.690
+  One-shot:    C=5.579, D=0.673
+  Arquivo sintético: 450_ult4657u362_saida.json
+  Arquivo one-shot:  225_ult4657u362_saida.json
+  Comando sintético: A complexidade das relações humanas muitas vezes nos conduz a questionar a verdadeira natureza dos s...
+  Comando one-shot:  O amor é um sentimento essencial à experiência humana, podendo manifestar-se de diversas formas — co...
+
+PAR 9:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): Quem ama, mata?Talvez a pergunta não foi formulada corretamente. Em todas as histórias, desde a do s...
+  GPT-4-turbo: C=5.671, D=0.805
+  One-shot:    C=5.272, D=0.650
+  Arquivo sintético: 444_ult4657u356_saida.json
+  Arquivo one-shot:  219_ult4657u356_saida.json
+  Comando sintético: O ciúme é um sentimento humano comum, mas quando se torna excessivo, pode levar a consequências prej...
+  Comando one-shot:  O amor é um sentimento complexo, capaz de despertar emoções intensas e contraditórias, que vão da al...
+
+PAR 10:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Estamos Vivemos em uma nova era, nona qual quando o liberalismoa liberdade sexual estaestá em alta e...
+  GPT-4-turbo: C=4.564, D=0.636
+  One-shot:    C=5.736, D=0.708
+  Arquivo sintético: 358_ult4657u490_saida.json
+  Arquivo one-shot:  174_ult4657u490_saida.json
+  Comando sintético: Vivemos em uma nova era, na qual a liberdade sexual está em alta entre os jovens. Com isso, para o h...
+  Comando one-shot:  No contexto atual, a liberdade sexual tem se expandido, principalmente entre os jovens, refletindo m...
+
+PAR 11:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): As cidadesvem vêm crescendo num ritmo fora do normal, com isso, o número de carros cresce em um ritm...
+  GPT-4-turbo: C=6.027, D=0.759
+  One-shot:    C=6.026, D=0.734
+  Arquivo sintético: 275_a-pressa-e-inimiga-do-bom-motorista_saida.json
+  Arquivo one-shot:  131_a-pressa-e-inimiga-do-bom-motorista_saida.json
+  Comando sintético: A urbanização acelerada e o aumento exponencial no número de veículos em grandes cidades elevaram os...
+  Comando one-shot:  O crescimento acelerado das cidades e o aumento da frota de veículos têm gerado congestionamentos ca...
+
+PAR 12:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): O que leva uma pessoa que se diz parceiro praticar um assassinato em nome desse suposto amor, por qu...
+  GPT-4-turbo: C=5.812, D=0.664
+  One-shot:    C=5.637, D=0.668
+  Arquivo sintético: 433_ult4657u345_saida.json
+  Arquivo one-shot:  208_ult4657u345_saida.json
+  Comando sintético: Em uma sociedade que valoriza intensamente o amor romântico, casos de crimes passionais surgem como ...
+  Comando one-shot:  O número de crimes motivados por ciúme, rejeição ou término de relacionamentos tem crescido nos últi...
+
+PAR 13:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): Atualmente muitos jovens estão cometendo loucuras por motivos de ciúmes,achando que iram resolver se...
+  GPT-4-turbo: C=5.447, D=0.755
+  One-shot:    C=5.503, D=0.669
+  Arquivo sintético: 437_ult4657u349_saida.json
+  Arquivo one-shot:  212_ult4657u349_saida.json
+  Comando sintético: O ciúme é uma emoção humana complexa que, quando não gerenciada adequadamente, pode levar a comporta...
+  Comando one-shot:  Em diversos contextos sociais, o sentimento de amor é frequentemente associado à ideia de posse e co...
+
+PAR 14:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Atualmente, o Brasil sofre com a criminalidade que aumenta a cada ano em todo país, principalmente e...
+  GPT-4-turbo: C=5.770, D=0.770
+  One-shot:    C=5.916, D=0.716
+  Arquivo sintético: 322_maior-indice-de-educacao-menor-indice-de-violencia_saida.json
+  Arquivo one-shot:  158_maior-indice-de-educacao-menor-indice-de-violencia_saida.json
+  Comando sintético: A influência da educação na prevenção da criminalidade no Brasil. Debata sobre como a melhoria na qu...
+  Comando one-shot:  O crescimento da criminalidade no Brasil tem se mostrado um dos maiores desafios enfrentados pela so...
+
+PAR 15:
+  Título (Sintético): 
+  Título (One-shot):  Amor com grande diferença de idade: será que isso funciona?
+  Redação (trecho): Atualmente não é raro encontrar casais com grande diferença de idade. Alguns casos dão certo, outros...
+  GPT-4-turbo: C=6.108, D=0.742
+  One-shot:    C=5.540, D=0.632
+  Arquivo sintético: 471_ult4657u445_saida.json
+  Arquivo one-shot:  228_ult4657u445_saida.json
+  Comando sintético: A sociedade contemporânea tem testemunhado uma variedade de formatos relacionais, incluindo aqueles ...
+  Comando one-shot:  Ao longo da história, as relações amorosas têm sido influenciadas por normas sociais e culturais que...
+
+PAR 16:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): O povo brasileiro ficou surpreso quando o principal assunto dos noticiários do país tropical passou ...
+  GPT-4-turbo: C=5.390, D=0.756
+  One-shot:    C=5.683, D=0.714
+  Arquivo sintético: 405_o-espirito-da-abundancia_saida.json
+  Arquivo one-shot:  201_o-espirito-da-abundancia_saida.json
+  Comando sintético: A crise hídrica tem emergido como um desafio global, evidenciando a vulnerabilidade dos recursos nat...
+  Comando one-shot:  A água é um dos recursos naturais mais importantes para a sobrevivência humana e o equilíbrio ambien...
+
+PAR 17:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): A crise hídrica enfrentada na região Sudeste alertou a população brasileira para um problema que já ...
+  GPT-4-turbo: C=5.688, D=0.714
+  One-shot:    C=5.439, D=0.687
+  Arquivo sintético: 408_secas_saida.json
+  Arquivo one-shot:  204_secas_saida.json
+  Comando sintético: A gestão dos recursos hídricos no Brasil e o enfrentamento das crises hídricas. Diante de variadas c...
+  Comando one-shot:  Nos últimos anos, o Brasil tem enfrentado uma preocupante crise hídrica, especialmente em regiões de...
+
+PAR 18:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): Muitos crimes são cometidos em nome do amor. Mas que tipo de amor é esse que se transforma emobceção...
+  GPT-4-turbo: C=5.717, D=0.808
+  One-shot:    C=5.508, D=0.683
+  Arquivo sintético: 441_ult4657u353_saida.json
+  Arquivo one-shot:  216_ult4657u353_saida.json
+  Comando sintético: A relação entre amor e violência: uma análise crítica sobre crimes passionais Em diversas sociedades...
+  Comando one-shot:  Historicamente, a ideia de amor foi associada a sentimentos nobres, como afeto, cuidado e respeito, ...
+
+PAR 19:
+  Título (Sintético): 
+  Título (One-shot):  Amor com grande diferença de idade: será que isso funciona?
+  Redação (trecho): Entre pelo menos em sua vida cotidiana , e pense quem seria a pessoa certa para você viver com elama...
+  GPT-4-turbo: C=5.302, D=0.669
+  One-shot:    C=5.506, D=0.695
+  Arquivo sintético: 475_ult4657u449_saida.json
+  Arquivo one-shot:  232_ult4657u449_saida.json
+  Comando sintético: O amor e suas implicações na qualidade de vida dos indivíduos A busca pelo amor e a felicidade são a...
+  Comando one-shot:  As relações amorosas sempre despertaram reflexões sobre o que significa amar e compartilhar a vida c...
+
+PAR 20:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Costumo dizer que virgem hoje nem mais fita cassete. E nem temos condições de ter mata virgem, pois ...
+  GPT-4-turbo: C=5.947, D=0.708
+  One-shot:    C=5.524, D=0.738
+  Arquivo sintético: 359_ult4657u491_saida.json
+  Arquivo one-shot:  175_ult4657u491_saida.json
+  Comando sintético: O papel dos valores morais tradicionais na sociedade contemporânea: uma análise crítica. Em um mundo...
+  Comando one-shot:  A virgindade é frequentemente debatida como um valor moral a ser preservado, mas seu significado vai...
+
+PAR 21:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): A cada ano, o volume de carros em circulação dentro das cidades aumenta. Em decorrência desse aument...
+  GPT-4-turbo: C=5.917, D=0.762
+  One-shot:    C=6.125, D=0.708
+  Arquivo sintético: 292_transito-uma-questao-de-seguranca-e-educacao_saida.json
+  Arquivo one-shot:  148_transito-uma-questao-de-seguranca-e-educacao_saida.json
+  Comando sintético: A segurança no trânsito urbano é um tema de crescente preocupação social, envolvendo desde o aumento...
+  Comando one-shot:  O aumento da frota de veículos nas grandes cidades brasileiras tem contribuído para congestionamento...
+
+PAR 22:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): A água é a substânciade que nós nós, seres humanos humanos, mais precisamos, e que não precisamos. N...
+  GPT-4-turbo: C=5.364, D=0.687
+  One-shot:    C=5.240, D=0.695
+  Arquivo sintético: 394_a-importancia-da-agua-para-os-seres-vivos_saida.json
+  Arquivo one-shot:  190_a-importancia-da-agua-para-os-seres-vivos_saida.json
+  Comando sintético: A crise hídrica e a sustentabilidade: desafios e soluções para a gestão dos recursos hídricos no Bra...
+  Comando one-shot:  A água é um recurso essencial para a manutenção da vida e para o funcionamento das atividades humana...
+
+PAR 23:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Em uma sociedade que não apresenta perplexidade alguma diante de relacionamentos descartáveis, é fat...
+  GPT-4-turbo: C=5.731, D=0.827
+  One-shot:    C=6.080, D=0.720
+  Arquivo sintético: 353_ult4657u485_saida.json
+  Arquivo one-shot:  169_ult4657u485_saida.json
+  Comando sintético: A persistência de comportamentos conservadores em uma sociedade que valoriza a liberdade individual....
+  Comando one-shot:  Em uma sociedade marcada por relacionamentos efêmeros, a expectativa de manter a virgindade até o ca...
+
+PAR 24:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): Otransito trânsito, conhecido como uma forma de locomoção, no qual são usados veículos automotores e...
+  GPT-4-turbo: C=1.231, D=1.000
+  One-shot:    C=5.768, D=0.689
+  Arquivo sintético: 283_o-transito-brasileiro-uma-problematica-a-ser-resolvida_saida.json
+  Arquivo one-shot:  139_o-transito-brasileiro-uma-problematica-a-ser-resolvida_saida.json
+  Comando sintético: 0 1 2 3 4 5 6 7 8 9 10 11 12
+  Comando one-shot:  O trânsito, essencial para a locomoção nas cidades, tornou-se palco de conflitos e um reflexo das em...
+
+PAR 25:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): O trânsito brasileiro, cada vez mais aglomerado devido a grande frota decarros carros, tornou-se um ...
+  GPT-4-turbo: C=5.725, D=0.740
+  One-shot:    C=6.025, D=0.702
+  Arquivo sintético: 288_pressa-o-egoimo-egoismo-ganha-vez_saida.json
+  Arquivo one-shot:  144_pressa-o-egoimo-egoismo-ganha-vez_saida.json
+  Comando sintético: A violência no trânsito brasileiro tem se intensificado, apresentando desafios complexos para a soci...
+  Comando one-shot:  O trânsito nas grandes cidades brasileiras tem se tornado cada vez mais congestionado, refletindo di...
+
+PAR 26:
+  Título (Sintético): 
+  Título (One-shot):  Amor com grande diferença de idade: será que isso funciona?
+  Redação (trecho): O relacionamento entre pessoas de diferentes idades não é novidade na sociedade na qual nós vivemos....
+  GPT-4-turbo: C=5.957, D=0.717
+  One-shot:    C=5.619, D=0.669
+  Arquivo sintético: 473_ult4657u447_saida.json
+  Arquivo one-shot:  230_ult4657u447_saida.json
+  Comando sintético: As relações amorosas entre indivíduos com grande diferença de idade sempre provocaram debates em div...
+  Comando one-shot:  Relacionamentos amorosos entre pessoas com grande diferença de idade sempre existiram e despertam di...
+
+PAR 27:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): O recente episódio que culminou com o assassinato da jovem Eloá Pimentel, de apenas 15 anos, pelo ex...
+  GPT-4-turbo: C=5.822, D=0.733
+  One-shot:    C=5.293, D=0.663
+  Arquivo sintético: 443_ult4657u355_saida.json
+  Arquivo one-shot:  218_ult4657u355_saida.json
+  Comando sintético: A violência em relacionamentos amorosos é uma problemática que afeta diversas camadas sociais e apre...
+  Comando one-shot:  Em diferentes momentos da história, o amor foi descrito como um sentimento capaz de inspirar gestos ...
+
+PAR 28:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): A poucos dias , o Brasil todo presenciou um caso no mínimo curioso, de Lindemberg Alves e sua ex-nam...
+  GPT-4-turbo: C=5.411, D=0.682
+  One-shot:    C=5.262, D=0.670
+  Arquivo sintético: 442_ult4657u354_saida.json
+  Arquivo one-shot:  217_ult4657u354_saida.json
+  Comando sintético: O conceito de amor e obsessão na sociedade contemporânea. Na sociedade atual, o amor frequentemente ...
+  Comando one-shot:  Em diversas sociedades, o amor é descrito como um sentimento nobre, associado à empatia, ao respeito...
+
+PAR 29:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): O trânsito é, hoje, um dos maiores problemas das grandes cidades brasileiras. Além dos prejuízos mat...
+  GPT-4-turbo: C=5.848, D=0.808
+  One-shot:    C=5.935, D=0.652
+  Arquivo sintético: 285_o-transito-e-o-comportamento-violento-nas-grandes-cidades_saida.json
+  Arquivo one-shot:  141_o-transito-e-o-comportamento-violento-nas-grandes-cidades_saida.json
+  Comando sintético: A transformação comportamental dos motoristas no trânsito: uma reflexão sobre civilidade e agressivi...
+  Comando one-shot:  O trânsito nas grandes cidades brasileiras é um desafio cotidiano, não apenas pelos congestionamento...
+
+PAR 30:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): As manchetes de jornais e revistas sempre estamparam crimes passionais. Muitas vezes o que se observ...
+  GPT-4-turbo: C=5.735, D=0.721
+  One-shot:    C=5.586, D=0.649
+  Arquivo sintético: 445_ult4657u357_saida.json
+  Arquivo one-shot:  220_ult4657u357_saida.json
+  Comando sintético: A relação entre amor e posse nas relações afetivas contemporâneas. Ao longo da história, o amor tem ...
+  Comando one-shot:  O amor é um sentimento humano essencial, associado à afetividade, à confiança e ao cuidado mútuo ent...
+
+PAR 31:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Virgindade é sinal de juízo, porque a pessoa estaestá se guardando só para seu marido ou esposa , qu...
+  GPT-4-turbo: C=5.871, D=0.679
+  One-shot:    C=6.019, D=0.714
+  Arquivo sintético: 355_ult4657u487_saida.json
+  Arquivo one-shot:  171_ult4657u487_saida.json
+  Comando sintético: A influência de figuras públicas na formação de valores juvenis Em uma sociedade cada vez mais influ...
+  Comando one-shot:  A forma como a sociedade encara a sexualidade juvenil é marcada por diferentes perspectivas culturai...
+
+PAR 32:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): Nos últimos tempos, o trânsito nas grandes cidadestêm tem aumentado muito, fazendo assim com que as ...
+  GPT-4-turbo: C=5.406, D=0.766
+  One-shot:    C=5.841, D=0.675
+  Arquivo sintético: 278_discussoes-no-transito_saida.json
+  Arquivo one-shot:  134_discussoes-no-transito_saida.json
+  Comando sintético: O aumento do tráfego nas grandes cidades e as consequências para a vida diária. Considerando os elev...
+  Comando one-shot:  O aumento do número de veículos nas grandes cidades brasileiras tem intensificado o estresse dos mot...
+
+PAR 33:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Atualmente, a sociedade brasileiraestá sofrente em meio ao sofre com o alto nível de violência, de v...
+  GPT-4-turbo: C=5.439, D=0.646
+  One-shot:    C=5.822, D=0.686
+  Arquivo sintético: 321_ja_saida.json
+  Arquivo one-shot:  157_ja_saida.json
+  Comando sintético: A violência urbana no Brasil: causas, impactos e estratégias de enfrentamento. A violência é um fenô...
+  Comando one-shot:  Nos últimos anos, o avanço da criminalidade tem se tornado um dos principais desafios enfrentados pe...
+
+PAR 34:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): Nos últimosDez dez anos, o transito trânsito no Brasil cresceu de forma exagerada, a exagerada. A fa...
+  GPT-4-turbo: C=5.961, D=0.705
+  One-shot:    C=5.969, D=0.699
+  Arquivo sintético: 287_os-perigos-do-transito-transito_saida.json
+  Arquivo one-shot:  143_os-perigos-do-transito-transito_saida.json
+  Comando sintético: A mobilidade urbana e seus desafios contemporâneos: uma análise crítica. Nas últimas décadas, a cres...
+  Comando one-shot:  Nos últimos anos, o trânsito nas grandes cidades brasileiras tem se tornado cada vez mais caótico, i...
+
+PAR 35:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): O fato dade a pessoa ser ou não virgem não define seu valor moral , e sim suas ações perante sua vid...
+  GPT-4-turbo: C=5.859, D=0.718
+  One-shot:    C=5.678, D=0.685
+  Arquivo sintético: 360_ult4657u492_saida.json
+  Arquivo one-shot:  176_ult4657u492_saida.json
+  Comando sintético: A formação de valores na adolescência e o papel das influências familiares e sociais na orientação s...
+  Comando one-shot:  A virgindade é frequentemente considerada um valor moral, mas sua relevância depende da compreensão ...
+
+PAR 36:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Virgindade. MaisA virgindade é mais um assunto a ser tratado como criticacrítica àquela que nos corr...
+  GPT-4-turbo: C=5.703, D=0.727
+  One-shot:    C=5.553, D=0.693
+  Arquivo sintético: 372_ult4657u504_saida.json
+  Arquivo one-shot:  188_ult4657u504_saida.json
+  Comando sintético: A construção social da virgindade e seu impacto nas relações contemporâneas. A virgindade, historica...
+  Comando one-shot:  Durante séculos, a virgindade foi associada a pureza e honra, principalmente feminina, representando...
+
+PAR 37:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): E É de grande relevância o tema apresentado, pois no Brasil a violência está cada vezmaior maior, pr...
+  GPT-4-turbo: C=5.589, D=0.705
+  One-shot:    C=5.965, D=0.692
+  Arquivo sintético: 331_violencia-no-brasil_saida.json
+  Arquivo one-shot:  167_violencia-no-brasil_saida.json
+  Comando sintético: A desigualdade social no Brasil é frequentemente citada como uma das causas raízes de diversos probl...
+  Comando one-shot:  A violência urbana tem crescido de forma significativa, especialmente nas periferias das grandes cid...
+
+PAR 38:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): Os recursos hídricos sempre foram primordiais para a manutenção da vida e de grandes civilizações.A ...
+  GPT-4-turbo: C=5.705, D=0.644
+  One-shot:    C=5.366, D=0.692
+  Arquivo sintético: 401_como-no-final-de-uma-fabula_saida.json
+  Arquivo one-shot:  197_como-no-final-de-uma-fabula_saida.json
+  Comando sintético: A gestão eficiente dos recursos hídricos como desafio contemporâneo no Brasil. No contexto brasileir...
+  Comando one-shot:  A água é um recurso essencial para a sobrevivência e para o desenvolvimento das sociedades, mas sua ...
+
+PAR 39:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): A princípio Em princípio , a violência que acontece atualmente tende a piorar se o governo brasileir...
+  GPT-4-turbo: C=5.648, D=0.689
+  One-shot:    C=5.449, D=0.652
+  Arquivo sintético: 316_assustadora_saida.json
+  Arquivo one-shot:  152_assustadora_saida.json
+  Comando sintético: Nos últimos anos, o Brasil enfrenta desafios significativos relacionados à segurança pública, com o ...
+  Comando one-shot:  A violência e a insegurança pública tornaram-se questões centrais no debate social brasileiro, afeta...
+
+PAR 40:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): A virgindade é uma escolha extremamente pessoal, e o jovem não deve sofrer influência da mídia, de a...
+  GPT-4-turbo: C=6.301, D=0.761
+  One-shot:    C=5.404, D=0.743
+  Arquivo sintético: 356_ult4657u488_saida.json
+  Arquivo one-shot:  172_ult4657u488_saida.json
+  Comando sintético: Na sociedade contemporânea, as decisões pessoais, especialmente aquelas relacionadas à sexualidade e...
+  Comando one-shot:  A virgindade é uma decisão pessoal que envolve aspectos de valores, cultura e educação. A influência...
+
+PAR 41:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): A violência urbana tornou-se um problema social constante em todo o país. A falta de planejamento e ...
+  GPT-4-turbo: C=6.208, D=0.740
+  One-shot:    C=5.952, D=0.677
+  Arquivo sintético: 329_urbana_saida.json
+  Arquivo one-shot:  165_urbana_saida.json
+  Comando sintético: A violência urbana no Brasil: causas multifatoriais e a busca por soluções integradas No contexto br...
+  Comando one-shot:  A violência urbana tem se consolidado como um problema social persistente em diversas cidades brasil...
+
+PAR 42:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): Penso que quem ama sempre quer bem a outra pessoa, jamais quer ve-la mal, o que acontece com casais ...
+  GPT-4-turbo: C=5.700, D=0.720
+  One-shot:    C=5.339, D=0.689
+  Arquivo sintético: 434_ult4657u346_saida.json
+  Arquivo one-shot:  209_ult4657u346_saida.json
+  Comando sintético: A violência doméstica é uma problemática persistente em diversas sociedades ao redor do mundo. Com f...
+  Comando one-shot:  Casos de violência motivados por sentimentos amorosos, como ciúme e rejeição, têm chamado a atenção ...
+
+PAR 43:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Em pleno sécséculo XXI, quando a sociedade já conseguiu derrubar vários tabus, ainda se discute o as...
+  GPT-4-turbo: C=5.732, D=0.691
+  One-shot:    C=5.519, D=0.736
+  Arquivo sintético: 357_ult4657u489_saida.json
+  Arquivo one-shot:  173_ult4657u489_saida.json
+  Comando sintético: A educação sexual nas escolas e no âmbito familiar: desafios e perspectivas no Brasil contemporâneo....
+  Comando one-shot:  A virgindade continua sendo um tema de discussão no século XXI, apesar da sociedade ter derrubado di...
+
+PAR 44:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): Essa molécula tão importantea vida , vem à vida vem sendo deixada de lado por uma parcela da socieda...
+  GPT-4-turbo: C=5.775, D=0.730
+  One-shot:    C=5.299, D=0.667
+  Arquivo sintético: 410_um-fluido-vital_saida.json
+  Arquivo one-shot:  206_um-fluido-vital_saida.json
+  Comando sintético: A gestão sustentável dos recursos hídricos no Brasil: desafios e perspectivas. O Brasil, apesar de a...
+  Comando one-shot:  Desde as civilizações antigas, a água é reconhecida como um elemento essencial à vida e ao desenvolv...
+
+PAR 45:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Hoje em dia estamosvivemos vivendo em um mundo cheio de violências, nossas sociedades estão sendo do...
+  GPT-4-turbo: C=5.677, D=0.740
+  One-shot:    C=5.433, D=0.668
+  Arquivo sintético: 319_brasil-x-violencias_saida.json
+  Arquivo one-shot:  155_brasil-x-violencias_saida.json
+  Comando sintético: A violência urbana no Brasil tem se manifestado de diversas formas, afetando a vida cotidiana e a se...
+  Comando one-shot:  Nas últimas décadas, o aumento dos índices de criminalidade tem preocupado a sociedade brasileira e ...
+
+PAR 46:
+  Título (Sintético): 
+  Título (One-shot):  Amor com grande diferença de idade: será que isso funciona?
+  Redação (trecho): Em meio a nossa sociedade moderna, existe um forte resquício do conservadorismo. Podemos presenciar ...
+  GPT-4-turbo: C=6.075, D=0.757
+  One-shot:    C=5.539, D=0.648
+  Arquivo sintético: 476_ult4657u450_saida.json
+  Arquivo one-shot:  233_ult4657u450_saida.json
+  Comando sintético: Na sociedade contemporânea, a diversidade de relações afetivas desafia preconceitos e conservadorism...
+  Comando one-shot:  Em diferentes períodos históricos, as relações amorosas foram influenciadas por valores sociais, rel...
+
+PAR 47:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): Em meioà a tantos problemas sociais, o que mais tem afetado a nossa população é a crise hídrica. Se ...
+  GPT-4-turbo: C=5.725, D=0.725
+  One-shot:    C=5.366, D=0.692
+  Arquivo sintético: 400_as-acoes-so-virao-quando-a-crise-se-tornar-um-problema-financeiro_saida.json
+  Arquivo one-shot:  196_as-acoes-so-virao-quando-a-crise-se-tornar-um-problema-financeiro_saida.json
+  Comando sintético: A crise hídrica no Brasil: reflexões sobre consumo e sustentabilidade No contexto atual, diversas re...
+  Comando one-shot:  A água é um recurso essencial para a sobrevivência e para o desenvolvimento das sociedades, mas sua ...
+
+PAR 48:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): A carência de água doce é um problema que já vem sendo alertado por especialistas há vários anos. Há...
+  GPT-4-turbo: C=5.553, D=0.757
+  One-shot:    C=5.293, D=0.652
+  Arquivo sintético: 411_uma-mudanca-profunda_saida.json
+  Arquivo one-shot:  207_uma-mudanca-profunda_saida.json
+  Comando sintético: A questão da escassez de água doce é um desafio global que afeta diversos aspectos da vida humana, d...
+  Comando one-shot:  A água doce é um recurso essencial para a sobrevivência humana, a produção de alimentos e o equilíbr...
+
+PAR 49:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): Segundo o dicionário, o verbo amar significa afeição profunda, zelo e cuidado ! Mas na prática, perc...
+  GPT-4-turbo: C=6.246, D=0.803
+  One-shot:    C=5.128, D=0.642
+  Arquivo sintético: 435_ult4657u347_saida.json
+  Arquivo one-shot:  210_ult4657u347_saida.json
+  Comando sintético: O fenômeno do amor e suas manifestações comportamentais na sociedade contemporânea. Na atualidade, o...
+  Comando one-shot:  A violência motivada por sentimentos amorosos, como ciúme e rejeição, tem sido tema recorrente em no...
+
+PAR 50:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): Muito além de ser apenas o solvente universal, a água é um composto inorgânico essencial a todos os ...
+  GPT-4-turbo: C=1.250, D=1.000
+  One-shot:    C=5.318, D=0.720
+  Arquivo sintético: 397_agua-e-vida_saida.json
+  Arquivo one-shot:  193_agua-e-vida_saida.json
+  Comando sintético: 0 2 6 7 8 9 10 11
+  Comando one-shot:  A água é um recurso essencial à manutenção da vida e ao equilíbrio ambiental, sendo fundamental para...
+
+PAR 51:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): Hoje em dia parece que virou moda cometer crimes pelo amor alheio , uma sensação de poder e até mesm...
+  GPT-4-turbo: C=5.957, D=0.734
+  One-shot:    C=5.423, D=0.680
+  Arquivo sintético: 439_ult4657u351_saida.json
+  Arquivo one-shot:  214_ult4657u351_saida.json
+  Comando sintético: A evolução dos padrões morais e éticos na sociedade contemporânea. Na história da humanidade, os pad...
+  Comando one-shot:  Casos de violência associados ao amor e à paixão têm despertado preocupação na sociedade contemporân...
+
+PAR 52:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): A dificuldade que o ser humano possui para compreender racionalmente os seus sentimentos é algo que ...
+  GPT-4-turbo: C=5.796, D=0.732
+  One-shot:    C=5.372, D=0.633
+  Arquivo sintético: 448_ult4657u360_saida.json
+  Arquivo one-shot:  223_ult4657u360_saida.json
+  Comando sintético: O amor, um sentimento profundamente humano, tem sido objeto de estudo e reflexão desde a Antiguidade...
+  Comando one-shot:  Desde tempos antigos, a literatura e a filosofia exploram as contradições e complexidades do amor hu...
+
+PAR 53:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): A água é um bem fundamental para a vida, não só humana, mas para todo ser vivo . Precisamos de água ...
+  GPT-4-turbo: C=5.526, D=0.782
+  One-shot:    C=5.474, D=0.679
+  Arquivo sintético: 398_agua-economizamos-ou-perdemos_saida.json
+  Arquivo one-shot:  194_agua-economizamos-ou-perdemos_saida.json
+  Comando sintético: A água, essencial para a vida na Terra, enfrenta desafios crescentes devido à sua escassez em muitas...
+  Comando one-shot:  A água é um recurso essencial à vida e ao equilíbrio dos ecossistemas, desempenhando papel indispens...
+
+PAR 54:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): Épossivel sim reduzir o nível de violencia no transito brasileiro. basta Basta que as pessoas tenham...
+  GPT-4-turbo: C=5.601, D=0.710
+  One-shot:    C=6.058, D=0.710
+  Arquivo sintético: 290_sem-titulo-_saida.json
+  Arquivo one-shot:  146_sem-titulo-_saida.json
+  Comando sintético: A violência no trânsito brasileiro é uma preocupante realidade, influenciada por múltiplos fatores q...
+  Comando one-shot:  O trânsito nas grandes cidades brasileiras é marcado por desafios que vão além da mobilidade, inclui...
+
+PAR 55:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Manter ou não a castidade até o casamento é algo que aflige muitos jovens. Em tempos de liberdade, a...
+  GPT-4-turbo: C=6.103, D=0.718
+  One-shot:    C=5.755, D=0.709
+  Arquivo sintético: 366_ult4657u498_saida.json
+  Arquivo one-shot:  182_ult4657u498_saida.json
+  Comando sintético: A autonomia na juventude e a decisão sobre a iniciação sexual: desafios e perspectivas. Na sociedade...
+  Comando one-shot:  Durante séculos, a virgindade foi considerada um símbolo de pureza e honra, especialmente em socieda...
+
+PAR 56:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): O Brasil vem enfrentando, nos últimos dias, grandesataques de violência e ataques do crime organizad...
+  GPT-4-turbo: C=6.049, D=0.780
+  One-shot:    C=5.906, D=0.648
+  Arquivo sintético: 318_brasil-um-guerrilheiro-recuado_saida.json
+  Arquivo one-shot:  154_brasil-um-guerrilheiro-recuado_saida.json
+  Comando sintético: A segurança pública é uma das principais preocupações em muitas sociedades contemporâneas, incluindo...
+  Comando one-shot:  A criminalidade e a sensação de insegurança têm se tornado temas recorrentes no cotidiano brasileiro...
+
+PAR 57:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): As páginas policiais têm ganhado ênfase atualmente. Tudo isso graças às batalhas travadas entre poli...
+  GPT-4-turbo: C=5.461, D=0.667
+  One-shot:    C=5.610, D=0.698
+  Arquivo sintético: 324_oprimida_saida.json
+  Arquivo one-shot:  160_oprimida_saida.json
+  Comando sintético: A violência urbana no Brasil e suas implicações sociais A violência urbana no Brasil é uma realidade...
+  Comando one-shot:  Nos últimos anos, o Brasil tem enfrentado uma escalada da violência urbana, com confrontos entre for...
+
+PAR 58:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): O amor é um sentimento único,ele liberta, não atormenta nem aprisiona . Não é certo pensarmos que o ...
+  GPT-4-turbo: C=5.950, D=0.743
+  One-shot:    C=5.576, D=0.709
+  Arquivo sintético: 440_ult4657u352_saida.json
+  Arquivo one-shot:  215_ult4657u352_saida.json
+  Comando sintético: O amor, frequentemente celebrado como uma das mais elevadas emoções humanas, pode, por vezes, ser ma...
+  Comando one-shot:  O amor é frequentemente retratado como um sentimento puro, capaz de promover empatia, respeito e uni...
+
+PAR 59:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Em 2012, a população brasileiraassistiu assistiu, e ainda continua assistindo pelos principais meios...
+  GPT-4-turbo: C=5.402, D=0.662
+  One-shot:    C=5.799, D=0.648
+  Arquivo sintético: 325_organizada_saida.json
+  Arquivo one-shot:  161_organizada_saida.json
+  Comando sintético: Em 2012, a população brasileira assistiu, e ainda continua assistindo pelos principais meios de comu...
+  Comando one-shot:  Nos últimos anos, o avanço das facções criminosas e a intensificação da violência em grandes centros...
+
+PAR 60:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Virgindade é um assunto muito crítico para se comentar, pois cada família, pessoa, grupo de amigos t...
+  GPT-4-turbo: C=6.300, D=0.770
+  One-shot:    C=5.744, D=0.694
+  Arquivo sintético: 364_ult4657u496_saida.json
+  Arquivo one-shot:  180_ult4657u496_saida.json
+  Comando sintético: A concepção de virgindade e suas implicações sociais e culturais em diferentes gerações. Na sociedad...
+  Comando one-shot:  A virgindade é um tema que envolve valores pessoais, familiares e sociais, sendo interpretada de for...
+
+PAR 61:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Não importa seorganizado organizados ou não não, os grupos criminosos que atuam no Brasil devem ser ...
+  GPT-4-turbo: C=5.605, D=0.686
+  One-shot:    C=5.620, D=0.708
+  Arquivo sintético: 314_a-policia-que-nos-acuda_saida.json
+  Arquivo one-shot:  150_a-policia-que-nos-acuda_saida.json
+  Comando sintético: A segurança pública é uma das principais preocupações dos cidadãos brasileiros, refletindo diretamen...
+  Comando one-shot:  A violência no Brasil apresenta crescimento constante e afeta diferentes regiões do país, tornando-s...
+
+PAR 62:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): Composta por dois átomos de hidrogênio e um de oxigênio, a água, a riqueza da qual tanto precisamos ...
+  GPT-4-turbo: C=5.789, D=0.895
+  One-shot:    C=5.241, D=0.700
+  Arquivo sintético: 403_limitada_saida.json
+  Arquivo one-shot:  199_limitada_saida.json
+  Comando sintético: A escassez de água é um problema global que afeta não apenas a disponibilidade desse recurso essenci...
+  Comando one-shot:  A água é um recurso natural indispensável para a vida e para o funcionamento das atividades humanas,...
+
+PAR 63:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Décadas atrás não se poderia falar em uma mulher que perdeu a virgindade antes do casamento , para. ...
+  GPT-4-turbo: C=5.790, D=0.629
+  One-shot:    C=5.396, D=0.711
+  Arquivo sintético: 369_ult4657u501_saida.json
+  Arquivo one-shot:  185_ult4657u501_saida.json
+  Comando sintético: A evolução da percepção social sobre a virgindade antes do casamento: entre tradições e modernidade....
+  Comando one-shot:  Durante boa parte da história, a virgindade feminina foi vista como um símbolo de pureza e honra, se...
+
+PAR 64:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): O número depessoas que praticam crimes contra o companheiro(a) está aumentando e os criminosos alega...
+  GPT-4-turbo: C=1.091, D=1.000
+  One-shot:    C=5.398, D=0.681
+  Arquivo sintético: 436_ult4657u348_saida.json
+  Arquivo one-shot:  211_ult4657u348_saida.json
+  Comando sintético: 0 1 2 3 4 5 6 7 8 9 10
+  Comando one-shot:  Casos de crimes passionais continuam a ocupar espaço nos noticiários e revelam um grave problema soc...
+
+PAR 65:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): "Quando alguém lhe oferece um presente e você não o aceita, de quem continua sendo o presente? - De ...
+  GPT-4-turbo: C=5.533, D=0.752
+  One-shot:    C=5.726, D=0.657
+  Arquivo sintético: 279_dualidade_saida.json
+  Arquivo one-shot:  135_dualidade_saida.json
+  Comando sintético: A violência no trânsito brasileiro é uma problemática multifacetada que engloba não apenas a conduçã...
+  Comando one-shot:  O aumento da violência nas vias urbanas brasileiras tem sido acompanhado por um crescimento signific...
+
+PAR 66:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): No mundo moderno em que vivemos, a maioria dos brasileiros, homens e mulheres, precisam sair de casa...
+  GPT-4-turbo: C=5.789, D=0.776
+  One-shot:    C=5.685, D=0.685
+  Arquivo sintético: 276_caos-nas-ruas_saida.json
+  Arquivo one-shot:  132_caos-nas-ruas_saida.json
+  Comando sintético: A mobilidade urbana e o uso de transportes públicos como reflexo do desenvolvimento social e econômi...
+  Comando one-shot:  Nas grandes cidades brasileiras, a dependência do carro particular tem aumentado significativamente,...
+
+PAR 67:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): A violência vem crescendo cada vez mais, levando em consideração que o número de policiais é pequeno...
+  GPT-4-turbo: C=5.422, D=0.681
+  One-shot:    C=6.006, D=0.709
+  Arquivo sintético: 320_feito-e-a-fazer_saida.json
+  Arquivo one-shot:  156_feito-e-a-fazer_saida.json
+  Comando sintético: A segurança pública é uma das principais responsabilidades do Estado, devendo garantir a proteção e ...
+  Comando one-shot:  Nos últimos anos, a criminalidade tem se mostrado um dos principais desafios enfrentados pela socied...
+
+PAR 68:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Nos últimos meses temos assistido nos noticiáriosos aos diversos ataques de facções criminosas no es...
+  GPT-4-turbo: C=5.756, D=0.733
+  One-shot:    C=5.389, D=0.623
+  Arquivo sintético: 323_o-caos-do-crime-organizado_saida.json
+  Arquivo one-shot:  159_o-caos-do-crime-organizado_saida.json
+  Comando sintético: A segurança pública é uma das principais preocupações da sociedade brasileira, envolvendo desde a ef...
+  Comando one-shot:  Os recentes ataques e confrontos entre facções criminosas e forças de segurança têm evidenciado a fr...
+
+PAR 69:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Nos dias atuais a violência está cada vez mais presente e mais frequente em nossas vidas. Até as cri...
+  GPT-4-turbo: C=5.667, D=0.710
+  One-shot:    C=6.008, D=0.744
+  Arquivo sintético: 332_violencia_saida.json
+  Arquivo one-shot:  168_violencia_saida.json
+  Comando sintético: A violência, fenômeno complexo e multifacetado, permeia diversas esferas da sociedade contemporânea ...
+  Comando one-shot:  A violência tem se tornado cada vez mais presente na vida cotidiana, afetando diferentes gerações e ...
+
+PAR 70:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): Diariamente, os noticiários nos apresentam casos de acidentes e desentendimentos no trânsito , sendo...
+  GPT-4-turbo: C=5.959, D=0.662
+  One-shot:    C=5.950, D=0.664
+  Arquivo sintético: 289_prever-e-se-preparar-eis-o-segredo_saida.json
+  Arquivo one-shot:  145_prever-e-se-preparar-eis-o-segredo_saida.json
+  Comando sintético: O trânsito nas grandes cidades brasileiras é frequentemente palco de tensões e conflitos, que não ra...
+  Comando one-shot:  O trânsito nas grandes cidades brasileiras apresenta desafios diários, envolvendo acidentes, desente...
+
+PAR 71:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Questão frequente nos debates a respeito da sociedade brasileira, a violência sem dúvida pode ser cl...
+  GPT-4-turbo: C=5.677, D=0.732
+  One-shot:    C=5.643, D=0.685
+  Arquivo sintético: 315_a-questao-da-violencia_saida.json
+  Arquivo one-shot:  151_a-questao-da-violencia_saida.json
+  Comando sintético: A violência, em suas diversas manifestações, perpetua-se como um desafio persistente nas sociedades ...
+  Comando one-shot:  A criminalidade no Brasil tem se mostrado um desafio persistente, manifestando-se de diferentes form...
+
+PAR 72:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Um dos grandes temas da atualidade se refere justamente aà opção de preservar ou não a virgindade at...
+  GPT-4-turbo: C=5.468, D=0.774
+  One-shot:    C=6.167, D=0.737
+  Arquivo sintético: 362_ult4657u494_saida.json
+  Arquivo one-shot:  178_ult4657u494_saida.json
+  Comando sintético: O papel das tradições culturais e pessoais na definição de escolhas íntimas e suas repercussões na v...
+  Comando one-shot:  A decisão de preservar ou não a virgindade envolve aspectos pessoais, culturais e morais, refletindo...
+
+PAR 73:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): Como muito vem a ser discutido, a falta de água no Brasil está gerando polêmica, problemas sociais e...
+  GPT-4-turbo: C=5.630, D=0.717
+  One-shot:    C=5.289, D=0.711
+  Arquivo sintético: 395_agua-aprendemos-com-a-atual-crise-hidrica_saida.json
+  Arquivo one-shot:  191_agua-aprendemos-com-a-atual-crise-hidrica_saida.json
+  Comando sintético: A água é um recurso vital para a sobrevivência humana e para a manutenção dos ecossistemas, no entan...
+  Comando one-shot:  A água é um recurso indispensável à sobrevivência humana e ao desenvolvimento das sociedades, sendo ...
+
+PAR 74:
+  Título (Sintético): 
+  Título (One-shot):  Amor com grande diferença de idade: será que isso funciona?
+  Redação (trecho): Desde a antiguidade, sempre existiram uniões entre casais com grandediferença de idade, até nos dias...
+  GPT-4-turbo: C=5.983, D=0.724
+  One-shot:    C=5.784, D=0.723
+  Arquivo sintético: 474_ult4657u448_saida.json
+  Arquivo one-shot:  231_ult4657u448_saida.json
+  Comando sintético: Em diferentes culturas e épocas, as relações amorosas entre pessoas com significativa diferença de i...
+  Comando one-shot:  Ao longo da história, relacionamentos entre pessoas com grande diferença de idade sempre existiram e...
+
+PAR 75:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): O Brasil foi evidenciado recentemente pela mídia internacional, por conta do crescentenúmero da índi...
+  GPT-4-turbo: C=5.798, D=0.762
+  One-shot:    C=5.459, D=0.713
+  Arquivo sintético: 326_politicas_saida.json
+  Arquivo one-shot:  162_politicas_saida.json
+  Comando sintético: A criminalidade no Brasil e a complexidade de suas causas: um panorama para reflexão. Considerando o...
+  Comando one-shot:  Nos últimos anos, o crescimento da criminalidade no Brasil tem despertado preocupações tanto dentro ...
+
+PAR 76:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): OTransito trânsito brasileiro está extremamente caótico, há caótico. Há anos a frota de carros cresc...
+  GPT-4-turbo: C=6.048, D=0.774
+  One-shot:    C=6.159, D=0.708
+  Arquivo sintético: 293_violencia-no-transito-transito-nacional_saida.json
+  Arquivo one-shot:  149_violencia-no-transito-transito-nacional_saida.json
+  Comando sintético: A mobilidade urbana e o uso excessivo de veículos particulares nas grandes cidades brasileiras. Disc...
+  Comando one-shot:  O crescimento constante da frota de veículos nas grandes cidades brasileiras tem gerado congestionam...
+
+PAR 77:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): O valor moral deve-se aà escolha de um parceiro e de um relacionamento estável. De nada adianta, pre...
+  GPT-4-turbo: C=5.527, D=0.664
+  One-shot:    C=5.518, D=0.680
+  Arquivo sintético: 368_ult4657u500_saida.json
+  Arquivo one-shot:  184_ult4657u500_saida.json
+  Comando sintético: No contexto atual, observa-se uma pluralidade de entendimentos sobre o que constitui a virgindade e ...
+  Comando one-shot:  Em diferentes períodos históricos, a virgindade foi considerada um símbolo de honra e pureza, sendo ...
+
+PAR 78:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): A crise hídrica que assola o País muito tem sido noticiada pelos meios de comunicação de massa. A pr...
+  GPT-4-turbo: C=5.802, D=0.736
+  One-shot:    C=5.462, D=0.717
+  Arquivo sintético: 404_mais-uma-gota-para-transbordar_saida.json
+  Arquivo one-shot:  200_mais-uma-gota-para-transbordar_saida.json
+  Comando sintético: A gestão dos recursos hídricos no Brasil: desafios e perspectivas para o futuro. A crise hídrica enf...
+  Comando one-shot:  A água é um dos recursos naturais mais essenciais à vida e à manutenção das atividades humanas, send...
+
+PAR 79:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): A cada dia que se passa, aumenta mais onumero número de casos de violência no trânsito e isso gera u...
+  GPT-4-turbo: C=5.804, D=0.696
+  One-shot:    C=5.678, D=0.645
+  Arquivo sintético: 281_melhoria-no-transito-uma-responsabilidade-de-todos-nos_saida.json
+  Arquivo one-shot:  137_melhoria-no-transito-uma-responsabilidade-de-todos-nos_saida.json
+  Comando sintético: A violência no trânsito nas grandes cidades brasileiras tem se mostrado um problema crescente que af...
+  Comando one-shot:  O aumento da frota de veículos nas grandes cidades brasileiras tem intensificado os engarrafamentos ...
+
+PAR 80:
+  Título (Sintético): 
+  Título (One-shot):  Amor com grande diferença de idade: será que isso funciona?
+  Redação (trecho): Com o mundo globalizado, é mais do quenormal que a sociedade fique mais liberal em relação a diverso...
+  GPT-4-turbo: C=6.000, D=0.787
+  One-shot:    C=5.780, D=0.688
+  Arquivo sintético: 477_ult4657u451_saida.json
+  Arquivo one-shot:  234_ult4657u451_saida.json
+  Comando sintético: As relações amorosas entre indivíduos com significativa diferença de idade frequentemente geram deba...
+  Comando one-shot:  As transformações culturais e sociais das últimas décadas ampliaram o debate sobre as formas de amar...
+
+PAR 81:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Podemos analisar que as dimensões que a violência tem tomado são alarmantes para a segurança da soci...
+  GPT-4-turbo: C=5.136, D=0.652
+  One-shot:    C=5.599, D=0.704
+  Arquivo sintético: 327_populacao-brasileira-refens-do-trafico-e-do-crime_saida.json
+  Arquivo one-shot:  163_populacao-brasileira-refens-do-trafico-e-do-crime_saida.json
+  Comando sintético: Podemos analisar que as dimensões que a violência tem tomado são alarmantes para a segurança da soci...
+  Comando one-shot:  O aumento da criminalidade em diferentes regiões do Brasil tem gerado crescente preocupação entre au...
+
+PAR 82:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): Hoje, em todo país, os acidentes de trânsito estão se tornando maiscomum comuns do se pensa, seja el...
+  GPT-4-turbo: C=5.612, D=0.816
+  One-shot:    C=5.592, D=0.684
+  Arquivo sintético: 280_e-um-direito-justo_saida.json
+  Arquivo one-shot:  136_e-um-direito-justo_saida.json
+  Comando sintético: A crescente complexidade do trânsito nas cidades brasileiras e seus impactos na vida da população. D...
+  Comando one-shot:  O crescimento da frota de veículos no Brasil tem tornado o trânsito cada vez mais complexo e arrisca...
+
+PAR 83:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): Estamos sentindo na pele, O que é a falta de responsabilidade, Por parte cometidapor no, E pelos gov...
+  GPT-4-turbo: C=5.806, D=0.650
+  One-shot:    C=5.312, D=0.713
+  Arquivo sintético: 406_olhando-o-presente-e-planejando-o-futuro_saida.json
+  Arquivo one-shot:  202_olhando-o-presente-e-planejando-o-futuro_saida.json
+  Comando sintético: A gestão sustentável de recursos naturais, como água e energia, representa um desafio crucial para o...
+  Comando one-shot:  A água é um recurso essencial à manutenção da vida e ao funcionamento das atividades humanas, como a...
+
+PAR 84:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): Dada a atual situação do trânsito brasileiro, é fato que os conflitos têm as mais diversas causas, t...
+  GPT-4-turbo: C=5.252, D=0.784
+  One-shot:    C=5.870, D=0.651
+  Arquivo sintético: 284_o-transito-caotico_saida.json
+  Arquivo one-shot:  140_o-transito-caotico_saida.json
+  Comando sintético: O papel da educação no comportamento dos motoristas e na qualidade do trânsito brasileiro. Inúmeras ...
+  Comando one-shot:  O trânsito nas cidades brasileiras apresenta conflitos frequentes que resultam em acidentes, estress...
+
+PAR 85:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): Hoje em dia édificil difícil encontrar alguma família que não tenha um carro, qualquer pessoa compro...
+  GPT-4-turbo: C=5.621, D=0.736
+  One-shot:    C=5.516, D=0.648
+  Arquivo sintético: 277_conscientizar-e-reduzir_saida.json
+  Arquivo one-shot:  133_conscientizar-e-reduzir_saida.json
+  Comando sintético: A crescente dependência do automóvel individual como meio de transporte principal nas cidades brasil...
+  Comando one-shot:  O crescimento do acesso a carros particulares no Brasil tem transformado o trânsito em um espaço de ...
+
+PAR 86:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): Todo adolescente tem suas dúvidas, medos e prazeres. A cabeça cheia de pensamentos, dúvidas e idéias...
+  GPT-4-turbo: C=5.887, D=0.717
+  One-shot:    C=5.671, D=0.671
+  Arquivo sintético: 361_ult4657u493_saida.json
+  Arquivo one-shot:  177_ult4657u493_saida.json
+  Comando sintético: A virgindade e suas implicações sociais e individuais na juventude contemporânea. Em meio a um mundo...
+  Comando one-shot:  A adolescência é um período de descobertas, dúvidas e pressões sociais, nas quais o jovem busca comp...
+
+PAR 87:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Os índices de criminalidade aumentam exponencialmente, enquanto um sentimento de insegurança eduvida...
+  GPT-4-turbo: C=6.046, D=0.793
+  One-shot:    C=5.697, D=0.723
+  Arquivo sintético: 330_violencia-e-causas_saida.json
+  Arquivo one-shot:  166_violencia-e-causas_saida.json
+  Comando sintético: A segurança pública e a violência urbana constituem desafios persistentes no cenário brasileiro, ref...
+  Comando one-shot:  A criminalidade tem aumentado de forma expressiva em diversas regiões do Brasil, gerando um sentimen...
+
+PAR 88:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): "O respeito é base de qualquer relacionamento", diz Regina Volpato, apresentadora do programa de TV ...
+  GPT-4-turbo: C=6.054, D=0.763
+  One-shot:    C=5.621, D=0.621
+  Arquivo sintético: 446_ult4657u358_saida.json
+  Arquivo one-shot:  221_ult4657u358_saida.json
+  Comando sintético: A dinâmica das relações afetivas na contemporaneidade e suas consequências sociais. No contexto atua...
+  Comando one-shot:  O amor é um sentimento complexo que desperta emoções intensas e variadas, sendo considerado essencia...
+
+PAR 89:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): O trânsito nas grades cidades brasileirastorna-se tem-se tornado , progressivamente, caóticos caótic...
+  GPT-4-turbo: C=5.699, D=0.748
+  One-shot:    C=6.309, D=0.732
+  Arquivo sintético: 291_transito-sem-violencia_saida.json
+  Arquivo one-shot:  147_transito-sem-violencia_saida.json
+  Comando sintético: O aumento progressivo do tráfego e dos acidentes nas áreas urbanas brasileiras levanta questões crít...
+  Comando one-shot:  O trânsito nas grandes cidades brasileiras enfrenta desafios crescentes, incluindo congestionamentos...
+
+PAR 90:
+  Título (Sintético): 
+  Título (One-shot):  Água: aprenderemos com a atual crise hídrica?
+  Redação (trecho): Há cerca de duas décadas, jáéramos estávamos informados de que a água doce é um recurso escasso e es...
+  GPT-4-turbo: C=5.706, D=0.804
+  One-shot:    C=5.503, D=0.706
+  Arquivo sintético: 399_agua-um-tesouro-desvalorizado_saida.json
+  Arquivo one-shot:  195_agua-um-tesouro-desvalorizado_saida.json
+  Comando sintético: Nos últimos anos, a escassez de água doce tornou-se uma preocupação global, exigindo ações imediatas...
+  Comando one-shot:  A água doce é um recurso essencial e limitado, fundamental para a sobrevivência humana, o equilíbrio...
+
+PAR 91:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade brasileira e os conflitos no trânsito
+  Redação (trecho): Otransito trânsito caótico do dia a dia e seus engarrafamentos acabam virando um grande inimigo do s...
+  GPT-4-turbo: C=5.920, D=0.786
+  One-shot:    C=5.802, D=0.740
+  Arquivo sintético: 282_o-pais-das-filas_saida.json
+  Arquivo one-shot:  138_o-pais-das-filas_saida.json
+  Comando sintético: O crescimento urbano acelerado e a consequente demanda por mobilidade têm levado a um aumento signif...
+  Comando one-shot:  O trânsito nas grandes cidades brasileiras tem se tornado cada vez mais caótico, causando engarrafam...
+
+PAR 92:
+  Título (Sintético): 
+  Título (One-shot):  A virgindade é um valor moral a ser preservado?
+  Redação (trecho): A revoluçãoComportamental do século passado e a AIDSaids obrigaram até as famílias mais tradicionais...
+  GPT-4-turbo: C=5.813, D=0.747
+  One-shot:    C=5.429, D=0.702
+  Arquivo sintético: 371_ult4657u503_saida.json
+  Arquivo one-shot:  187_ult4657u503_saida.json
+  Comando sintético: A percepção da virgindade e da sexualidade sofreu significativas transformações ao longo das últimas...
+  Comando one-shot:  Durante grande parte da história, a virgindade foi associada à moralidade e à honra, principalmente ...
+
+PAR 93:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): É notável que o Brasil, infelizmente, possuio um sistema de segurança pública é precário precário e,...
+  GPT-4-turbo: C=5.469, D=0.648
+  One-shot:    C=6.131, D=0.727
+  Arquivo sintético: 328_sem-titulo-_saida.json
+  Arquivo one-shot:  164_sem-titulo-_saida.json
+  Comando sintético: A segurança pública é um direito fundamental e um desafio persistente em muitas sociedades contempor...
+  Comando one-shot:  O aumento da criminalidade nas cidades brasileiras tem gerado preocupação crescente entre cidadãos e...
+
+PAR 94:
+  Título (Sintético): 
+  Título (One-shot):  Amar pode levar ao crime ou quem ama não mata?
+  Redação (trecho): "Ame seu próximo como a si mesmo". Uma frase que atravessou gerações está desgastada e insossa, é es...
+  GPT-4-turbo: C=1.500, D=1.000
+  One-shot:    C=5.572, D=0.679
+  Arquivo sintético: 438_ult4657u350_saida.json
+  Arquivo one-shot:  213_ult4657u350_saida.json
+  Comando sintético: 6 7 8 13 14 19
+  Comando one-shot:  Casos de violência motivados por ciúme ou por separações amorosas têm se tornado recorrentes e chama...
+
+PAR 95:
+  Título (Sintético): 
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): Estamos vivendo em plena revoluçãotecnológica , tempos estes em que é necessário o domínio de no mín...
+  GPT-4-turbo: C=5.849, D=0.676
+  One-shot:    C=5.705, D=0.650
+  Arquivo sintético: 82_ult4657u105_saida.json
+  Arquivo one-shot:  37_ult4657u105_saida.json
+  Comando sintético: No contexto atual, dominar a própria língua materna e ter conhecimento de línguas estrangeiras torno...
+  Comando one-shot:  O domínio da língua portuguesa é essencial para a inserção social e profissional dos cidadãos em um ...
+
+PAR 96:
+  Título (Sintético): 
+  Título (One-shot):  A sociedade está perdendo a batalha contra o crime?
+  Redação (trecho): Na última década, a questão da criminalidade passou a serconsiderado considerada um problema e um de...
+  GPT-4-turbo: C=1.167, D=1.000
+  One-shot:    C=5.975, D=0.677
+  Arquivo sintético: 317_brasil-do-cristo-redentor-e-das-faccoes-criminosas_saida.json
+  Arquivo one-shot:  153_brasil-do-cristo-redentor-e-das-faccoes-criminosas_saida.json
+  Comando sintético: 0 1 4 2 3 6 8 5 7 9 10 11
+  Comando one-shot:  A criminalidade no Brasil tornou-se um dos temas mais recorrentes e preocupantes das últimas décadas...
+
+PAR 97:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): Ao Com o passar dos anos, as discussões sobre a aids veem vêm perdendo destaque, o que pode ser se d...
+  GPT-4-turbo: C=5.343, D=0.705
+  One-shot:    C=5.165, D=0.652
+  Arquivo sintético: 12_atualmente_saida.json
+  Arquivo one-shot:  7_atualmente_saida.json
+  Comando sintético: A evolução das percepções e práticas de prevenção ao HIV/AIDS na sociedade contemporânea. Diante dos...
+  Comando one-shot:  Nas décadas de 1980 e 1990, a Aids foi vista como uma das maiores crises de saúde pública da históri...
+
+PAR 98:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): Um mal da sociedade que vem sendo ignoradoq esquecida e esquecido pelos jovens, o uso da camisinha c...
+  GPT-4-turbo: C=6.099, D=0.747
+  One-shot:    C=5.022, D=0.630
+  Arquivo sintético: 7_a-aids-estaria-sendo-esquecida_saida.json
+  Arquivo one-shot:  2_a-aids-estaria-sendo-esquecida_saida.json
+  Comando sintético: O desafio da prevenção de doenças sexualmente transmissíveis no contexto juvenil Em um mundo onde a ...
+  Comando one-shot:  Nas décadas de 1980 e 1990, a epidemia da Aids despertou medo e mobilizou governos, artistas e a soc...
+
+PAR 99:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): É sabido por todos que a Aids é uma doença sem cura e sexualmente transmissível. Com o atual descaso...
+  GPT-4-turbo: C=5.577, D=0.712
+  One-shot:    C=5.022, D=0.630
+  Arquivo sintético: 6_a-aids-e-seu-contagio_saida.json
+  Arquivo one-shot:  1_a-aids-e-seu-contagio_saida.json
+  Comando sintético: A Aids, identificada pela primeira vez nos anos 1980, continua sendo uma preocupação de saúde públic...
+  Comando one-shot:  Nas décadas de 1980 e 1990, a epidemia da Aids despertou medo e mobilizou governos, artistas e a soc...
+
+PAR 100:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): A Aids não mudou seu caráter letal e destrutivo desde a década 80. Considerando ainda seu aspecto bi...
+  GPT-4-turbo: C=5.588, D=0.661
+  One-shot:    C=4.847, D=0.633
+  Arquivo sintético: 16_falacia-da-juventude_saida.json
+  Arquivo one-shot:  11_falacia-da-juventude_saida.json
+  Comando sintético: A persistência da AIDS na sociedade contemporânea e o desafio do acesso ao tratamento Desde a sua id...
+  Comando one-shot:  Nas décadas de 1980 e 1990, o vírus HIV provocou uma das maiores crises sanitárias da história, impa...
+
+PAR 101:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): A 25 anos atrás o destaque primordial nas mídias brasileiras era o fato em que o cantor Cazuza assum...
+  GPT-4-turbo: C=5.504, D=0.722
+  One-shot:    C=5.163, D=0.636
+  Arquivo sintético: 20_sexo-versos-versus-descuido-fatalidades_saida.json
+  Arquivo one-shot:  15_sexo-versos-versus-descuido-fatalidades_saida.json
+  Comando sintético: Desde o final do século XX, a AIDS, causada pelo vírus HIV, tem sido uma das principais preocupações...
+  Comando one-shot:  Nas décadas de 1980 e 1990, a Aids era vista como uma das maiores ameaças à saúde pública, provocand...
+
+PAR 102:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): A Aidse é uma doença minuciosa, e jovens subestimam a contaminaçãodo pelo vírus HIV. Os sintomas pod...
+  GPT-4-turbo: C=5.798, D=0.758
+  One-shot:    C=5.258, D=0.687
+  Arquivo sintético: 14_condicoes-para-jovens-sem-medo_saida.json
+  Arquivo one-shot:  9_condicoes-para-jovens-sem-medo_saida.json
+  Comando sintético: A AIDS, desde a sua identificação na década de 1980, tem sido uma das maiores preocupações de saúde ...
+  Comando one-shot:  Nas décadas de 1980 e 1990, o surgimento da Aids causou forte impacto social e medo coletivo, em um ...
+
+PAR 103:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): A Aids, é A Aids é, sem dúvida, uma das doenças que tem causado grande índice de mortes, onde milhar...
+  GPT-4-turbo: C=1.000, D=1.000
+  One-shot:    C=5.459, D=0.726
+  Arquivo sintético: 13_como-conviver-com-a-aids_saida.json
+  Arquivo one-shot:  8_como-conviver-com-a-aids_saida.json
+  Comando sintético: 0 1 2 3 4 5 6 7 8 9
+  Comando one-shot:  Desde seu surgimento, a Aids representa um dos maiores desafios da saúde pública mundial, afetando m...
+
+PAR 104:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): Os jovens e adolescentes da atualidade não assistiram à descoberta do vírus HIV em 1981 e, embora mu...
+  GPT-4-turbo: C=5.486, D=0.683
+  One-shot:    C=5.265, D=0.698
+  Arquivo sintético: 8_a-vida-nao-pode-parar_saida.json
+  Arquivo one-shot:  3_a-vida-nao-pode-parar_saida.json
+  Comando sintético: A persistência do desafio do HIV/AIDS no Brasil contemporâneo. Na era da informação e dos avanços ci...
+  Comando one-shot:  Durante as décadas de 1980 e 1990, a Aids foi um dos temas mais debatidos em todo o mundo, mobilizan...
+
+PAR 105:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): A população brasileira continua esquecendo da prevenção contra a Aids. Muitos já não se lembram mais...
+  GPT-4-turbo: C=5.344, D=0.752
+  One-shot:    C=5.088, D=0.672
+  Arquivo sintético: 10_aids-sem-medo_saida.json
+  Arquivo one-shot:  5_aids-sem-medo_saida.json
+  Comando sintético: A AIDS, identificada pela primeira vez nos anos 80, ainda é uma das maiores preocupações de saúde pú...
+  Comando one-shot:  Nas décadas de 1980 e 1990, a Aids foi uma das doenças mais temidas do mundo, mobilizando campanhas ...
+
+PAR 106:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): Com o passar dos anos, a ciência vem avançando e se modernizando cada vezmais mais, principalmente q...
+  GPT-4-turbo: C=5.754, D=0.723
+  One-shot:    C=5.256, D=0.641
+  Arquivo sintético: 19_sem-titulo-_saida.json
+  Arquivo one-shot:  14_sem-titulo-_saida.json
+  Comando sintético: A evolução na pesquisa e tratamento da AIDS e seu impacto na sociedade contemporânea. Discorra sobre...
+  Comando one-shot:  Desde o surgimento da Aids, na década de 1980, a comunidade científica tem concentrado esforços para...
+
+PAR 107:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): Nos últimos anos presenciamos a tomada de iniciativa de grupos de médicos, em busca de uma cura para...
+  GPT-4-turbo: C=6.312, D=0.731
+  One-shot:    C=5.313, D=0.709
+  Arquivo sintético: 9_aids-doenca-fatal_saida.json
+  Arquivo one-shot:  4_aids-doenca-fatal_saida.json
+  Comando sintético: A evolução das campanhas de conscientização sobre doenças sexualmente transmissíveis e seus impactos...
+  Comando one-shot:  Desde a década de 1980, a Aids representa um desafio para a ciência e para a sociedade, mobilizando ...
+
+PAR 108:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): A Aids surgiu nos anos 70, na África, porém, até o início dos anos90 90, não era um assunto muito di...
+  GPT-4-turbo: C=5.437, D=0.757
+  One-shot:    C=5.287, D=0.663
+  Arquivo sintético: 18_o-mal-do-seculo_saida.json
+  Arquivo one-shot:  13_o-mal-do-seculo_saida.json
+  Comando sintético: Desde sua identificação nos anos 70, a AIDS continua a ser um desafio global de saúde pública. Apesa...
+  Comando one-shot:  A Aids surgiu como uma epidemia mundial nas últimas décadas do século XX, despertando medo e mobiliz...
+
+PAR 109:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): "Ideologia", "O tempo nãopára para " e "Exagerado" são algumas das músicas que eternizaram o cantor ...
+  GPT-4-turbo: C=5.424, D=0.660
+  One-shot:    C=5.217, D=0.663
+  Arquivo sintético: 17_joias-perdidas-em-silencio_saida.json
+  Arquivo one-shot:  12_joias-perdidas-em-silencio_saida.json
+  Comando sintético: Na contemporaneidade, observa-se uma crescente preocupação com a saúde pública global, especialmente...
+  Comando one-shot:  Durante as décadas de 1980 e 1990, a Aids esteve no centro das atenções mundiais, provocando medo, e...
+
+PAR 110:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): Desde de quando foi descoberta, a Aids( síndrome da imunodeficiência adquirida) já matou milhares de...
+  GPT-4-turbo: C=5.531, D=0.639
+  One-shot:    C=5.176, D=0.632
+  Arquivo sintético: 21_uma-questao-de-consciencia_saida.json
+  Arquivo one-shot:  16_uma-questao-de-consciencia_saida.json
+  Comando sintético: A AIDS continua a ser uma das mais graves questões de saúde pública no mundo inteiro, apesar dos ava...
+  Comando one-shot:  Desde sua identificação na década de 1980, a Aids transformou-se de uma doença cercada de medo e est...
+
+PAR 111:
+  Título (Sintético): A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Título (One-shot):  A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  Redação (trecho): A Aids é uma doença que, se não tratada corretamente, leva seu portador ao óbito. Jovens estão, cada...
+  GPT-4-turbo: C=5.946, D=0.732
+  One-shot:    C=5.375, D=0.664
+  Arquivo sintético: 11_ate-quando-nao-levar-a-serio_saida.json
+  Arquivo one-shot:  6_ate-quando-nao-levar-a-serio_saida.json
+  Comando sintético: O impacto da precocidade da vida sexual entre jovens e a percepção sobre doenças sexualmente transmi...
+  Comando one-shot:  Desde o surgimento da epidemia de Aids, nas décadas de 1980 e 1990, a doença despertou medo e provoc...
+
+PAR 112:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): Neste contexto atual, em que o aquecimento global se tornou uma realidade, discutir sobre geração de...
+  GPT-4-turbo: C=1.000, D=0.714
+  One-shot:    C=5.762, D=0.680
+  Arquivo sintético: 61_ult4657u82_saida.json
+  Arquivo one-shot:  35_ult4657u82_saida.json
+  Comando sintético: 0 2 3 4 1 3 4
+  Comando one-shot:  O aquecimento global tem exigido que países busquem fontes de energia alternativas, com menor impact...
+
+PAR 113:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): Tivemos há pouco tempoatraz um sangrento conflito entre Estados Unidos e Iraque por questões energét...
+  GPT-4-turbo: C=6.217, D=0.759
+  One-shot:    C=6.467, D=0.660
+  Arquivo sintético: 60_ult4657u81_saida.json
+  Arquivo one-shot:  34_ult4657u81_saida.json
+  Comando sintético: A energia nuclear, conhecida por sua capacidade de gerar grandes quantidades de energia elétrica, te...
+  Comando one-shot:  Nos últimos anos, conflitos internacionais envolvendo energia nuclear têm evidenciado os riscos polí...
+
+PAR 114:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): Podemos observar que,assim como a maioria dos atos e fatos das nossas vidas, o uso da energia nuclea...
+  GPT-4-turbo: C=5.610, D=0.679
+  One-shot:    C=5.910, D=0.693
+  Arquivo sintético: 57_ult4657u78_saida.json
+  Arquivo one-shot:  31_ult4657u78_saida.json
+  Comando sintético: Na sociedade contemporânea, o equilíbrio no uso dos recursos energéticos surge como um imperativo. O...
+  Comando one-shot:  O uso da energia nuclear tem sido debatido globalmente por suas vantagens e desvantagens em relação ...
+
+PAR 115:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): Percebe-se atualmente uma dinâmica mundial de tendências a novas fontes energéticas,porém deve-se re...
+  GPT-4-turbo: C=5.775, D=0.690
+  One-shot:    C=5.397, D=0.612
+  Arquivo sintético: 44_ult4657u65_saida.json
+  Arquivo one-shot:  18_ult4657u65_saida.json
+  Comando sintético: A busca por fontes de energia que aliem eficiência e sustentabilidade é um dos grandes desafios do s...
+  Comando one-shot:  A crescente demanda por energia no mundo tem impulsionado debates sobre o uso de fontes alternativas...
+
+PAR 116:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): A energia nuclear temvarias utilidades e diferente do que muitos pensam, sua utilidades vão além do ...
+  GPT-4-turbo: C=6.324, D=0.743
+  One-shot:    C=5.702, D=0.661
+  Arquivo sintético: 50_ult4657u71_saida.json
+  Arquivo one-shot:  24_ult4657u71_saida.json
+  Comando sintético: Discuta a viabilidade da energia nuclear como alternativa para o futuro energético sustentável, cons...
+  Comando one-shot:  A energia nuclear é uma tecnologia que vai além do fornecimento de energia, sendo utilizada também n...
+
+PAR 117:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): Com o anúncio do Governo de que se planeja instalar uma terceira Usina Nuclear, a Angra 3, polêmicas...
+  GPT-4-turbo: C=1.235, D=0.706
+  One-shot:    C=5.831, D=0.662
+  Arquivo sintético: 55_ult4657u76_saida.json
+  Arquivo one-shot:  29_ult4657u76_saida.json
+  Comando sintético: 1 3 4 5 6 7 8 11 0 2 6 7 8 9 10 11 11
+  Comando one-shot:  A energia é essencial para a vida moderna e para o funcionamento da economia, sendo necessária para ...
+
+PAR 118:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): Goiânia. Chermobyl. Hiroshima.Passagens da história que demonstram que a energia nuclear desde o com...
+  GPT-4-turbo: C=5.635, D=0.708
+  One-shot:    C=5.805, D=0.670
+  Arquivo sintético: 59_ult4657u80_saida.json
+  Arquivo one-shot:  33_ult4657u80_saida.json
+  Comando sintético: A energia nuclear tem sido um tema de intenso debate ao redor do mundo, envolvendo questões que vão ...
+  Comando one-shot:  Ao longo da história, acidentes nucleares em diferentes países evidenciam que a energia nuclear apre...
+
+PAR 119:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): A expansão da produção de energia nuclear no Brasil com a implantação da usina Angra 3, tem dividido...
+  GPT-4-turbo: C=5.355, D=0.691
+  One-shot:    C=5.460, D=0.672
+  Arquivo sintético: 62_ult4657u83_saida.json
+  Arquivo one-shot:  36_ult4657u83_saida.json
+  Comando sintético: A discussão sobre a expansão da energia nuclear no Brasil e sua relação com o desenvolvimento susten...
+  Comando one-shot:  A busca por fontes de energia que conciliem eficiência e sustentabilidade tem levado diversos países...
+
+PAR 120:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): O crescimento econômico do Brasil e seu destaque internacional na contemporaneidade estão relacionad...
+  GPT-4-turbo: C=6.159, D=0.768
+  One-shot:    C=5.696, D=0.660
+  Arquivo sintético: 58_ult4657u79_saida.json
+  Arquivo one-shot:  32_ult4657u79_saida.json
+  Comando sintético: A energia nuclear, fonte alternativa de produção energética, apresenta-se como uma solução potencial...
+  Comando one-shot:  O crescimento econômico e o desenvolvimento tecnológico de um país estão diretamente relacionados à ...
+
+PAR 121:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): Lavoisier, francês, pai da Química moderna, dizia em sua teoria que "na natureza nada se cria, nada ...
+  GPT-4-turbo: C=1.545, D=0.500
+  One-shot:    C=5.822, D=0.654
+  Arquivo sintético: 54_ult4657u75_saida.json
+  Arquivo one-shot:  28_ult4657u75_saida.json
+  Comando sintético: 5 6 7 8 9 10 11 12 13 14 15 5 6 7 8 9 10 11 12 13 14 15
+  Comando one-shot:  A energia é um recurso essencial para a vida humana, para o funcionamento da economia e para as rela...
+
+PAR 122:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): As fontes de energia, por mais diversas que sejam, sempre apresentaram uma real importância no desen...
+  GPT-4-turbo: C=5.670, D=0.770
+  One-shot:    C=5.536, D=0.631
+  Arquivo sintético: 49_ult4657u70_saida.json
+  Arquivo one-shot:  23_ult4657u70_saida.json
+  Comando sintético: A energia nuclear, considerada uma das fontes de energia mais limpas por não emitir gases de efeito ...
+  Comando one-shot:  A energia é um recurso essencial para o desenvolvimento humano, podendo ser obtida de diferentes fon...
+
+PAR 123:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): O Brasil é um país rico em alternativas para a geração de energia, principalmente no que diz respeit...
+  GPT-4-turbo: C=5.780, D=0.740
+  One-shot:    C=5.498, D=0.679
+  Arquivo sintético: 45_ult4657u66_saida.json
+  Arquivo one-shot:  19_ult4657u66_saida.json
+  Comando sintético: O Brasil, país de grande extensão territorial e diversidade climática, possui uma variedade de recur...
+  Comando one-shot:  O crescimento econômico e populacional tem ampliado a demanda por energia em todo o mundo, intensifi...
+
+PAR 124:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): Há muitos anos jáse discute questões relativas à utilização da energia nuclear . Muitas pessoas a de...
+  GPT-4-turbo: C=6.211, D=0.719
+  One-shot:    C=5.925, D=0.657
+  Arquivo sintético: 52_ult4657u73_saida.json
+  Arquivo one-shot:  26_ult4657u73_saida.json
+  Comando sintético: A energia nuclear, muitas vezes vista como uma solução para as demandas energéticas crescentes, leva...
+  Comando one-shot:  A busca por fontes de energia limpa é um dos grandes desafios do século XXI, motivada pelo aumento d...
+
+PAR 125:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): O Brasil parece caminhar a passos lentos em direção ao desenvolvimento. Essa lentidão é devida a uma...
+  GPT-4-turbo: C=6.440, D=0.827
+  One-shot:    C=5.450, D=0.629
+  Arquivo sintético: 43_ult4657u64_saida.json
+  Arquivo one-shot:  17_ult4657u64_saida.json
+  Comando sintético: O desenvolvimento de um país é frequentemente medido por indicadores econômicos e avanços tecnológic...
+  Comando one-shot:  A busca pelo desenvolvimento econômico e tecnológico tem levado diversos países a investir em fontes...
+
+PAR 126:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): A energia nuclear é uma forma de energia muito satisfatória, porém que gera muita polêmica e discuss...
+  GPT-4-turbo: C=5.742, D=0.692
+  One-shot:    C=5.830, D=0.665
+  Arquivo sintético: 46_ult4657u67_saida.json
+  Arquivo one-shot:  20_ult4657u67_saida.json
+  Comando sintético: O uso da energia nuclear como fonte de energia sustentável e suas implicações ambientais e sociais. ...
+  Comando one-shot:  O crescimento populacional e o desenvolvimento econômico têm aumentado significativamente a demanda ...
+
+PAR 127:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): O impacto ambiental causado pelo homem tornou-se uma das principais preocupações do mundo.Uma das so...
+  GPT-4-turbo: C=5.689, D=0.696
+  One-shot:    C=5.888, D=0.716
+  Arquivo sintético: 51_ult4657u72_saida.json
+  Arquivo one-shot:  25_ult4657u72_saida.json
+  Comando sintético: A busca por fontes de energia que atendam às crescentes demandas globais e que, simultaneamente, min...
+  Comando one-shot:  O impacto ambiental causado pelas atividades humanas tornou-se um dos principais desafios da atualid...
+
+PAR 128:
+  Título (Sintético): A energia nuclear é uma boa solução para o Brasil?
+  Título (One-shot):  A energia nuclear é uma boa solução para o Brasil?
+  Redação (trecho): Ao analisarmos o quadro de problemas no Brasil, citamoso aquecimento global e a degradação do meio a...
+  GPT-4-turbo: C=6.054, D=0.715
+  One-shot:    C=5.930, D=0.696
+  Arquivo sintético: 53_ult4657u74_saida.json
+  Arquivo one-shot:  27_ult4657u74_saida.json
+  Comando sintético: A busca por alternativas energéticas sustentáveis é uma demanda global frente às mudanças climáticas...
+  Comando one-shot:  O aquecimento global e a degradação ambiental são desafios urgentes que afetam a população e o equil...
+
+PAR 129:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): A arte de falar e escrever bem em uma língua é a primeira das definições apresentadas pelo Aurélio ....
+  GPT-4-turbo: C=5.667, D=0.701
+  One-shot:    C=5.442, D=0.647
+  Arquivo sintético: 86_ult4657u109_saida.json
+  Arquivo one-shot:  41_ult4657u109_saida.json
+  Comando sintético: A evolução tecnológica e a expansão das redes sociais redefiniram a maneira como nos comunicamos. Ne...
+  Comando one-shot:  A língua portuguesa possui regras formais que orientam a escrita e a fala, garantindo clareza e comp...
+
+PAR 130:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): Palavras acentuadas indevidamente ou falta de acentuação das mesmas, cacografias, erros de concordân...
+  GPT-4-turbo: C=6.294, D=0.762
+  One-shot:    C=5.754, D=0.655
+  Arquivo sintético: 85_ult4657u108_saida.json
+  Arquivo one-shot:  40_ult4657u108_saida.json
+  Comando sintético: Na sociedade contemporânea, a comunicação eficaz é um pilar fundamental tanto no âmbito pessoal quan...
+  Comando one-shot:  O uso correto da gramática é fundamental para a clareza e credibilidade na comunicação, tanto na fal...
+
+PAR 131:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): Muitos discutem sobre a real utilidade da gramática:seria a gramática cheia de normas desnecessárias...
+  GPT-4-turbo: C=5.630, D=0.739
+  One-shot:    C=5.627, D=0.638
+  Arquivo sintético: 95_ult4657u118_saida.json
+  Arquivo one-shot:  50_ult4657u118_saida.json
+  Comando sintético: No mundo contemporâneo, a gramática e suas normas continuam sendo um pilar fundamental para a comuni...
+  Comando one-shot:  A gramática estabelece regras e normas que padronizam a língua, permitindo que diferentes pessoas po...
+
+PAR 132:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): Uma das características mais marcantes de um povo, é a sua língua , indispensável meio de comunicaçã...
+  GPT-4-turbo: C=6.130, D=0.675
+  One-shot:    C=5.804, D=0.676
+  Arquivo sintético: 97_ult4657u120_saida.json
+  Arquivo one-shot:  52_ult4657u120_saida.json
+  Comando sintético: A língua portuguesa, elemento vital de comunicação e expressão cultural, apresenta uma riqueza vocab...
+  Comando one-shot:  A língua é um elemento central da identidade de um povo e um instrumento essencial de comunicação. O...
+
+PAR 133:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): O uso correto das regras gramaticais enobrece e valoriza a comunicação. A língua é um organismo vivo...
+  GPT-4-turbo: C=5.907, D=0.729
+  One-shot:    C=5.890, D=0.714
+  Arquivo sintético: 96_ult4657u119_saida.json
+  Arquivo one-shot:  51_ult4657u119_saida.json
+  Comando sintético: A norma culta da língua portuguesa é frequentemente vista como um indicativo de educação e profissio...
+  Comando one-shot:  A gramática estabelece normas que padronizam a língua, permitindo que diferentes falantes compreenda...
+
+PAR 134:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): Há 40 anos as previsões para o século XXI variavam. Das desejadas câmaras de teletransporte ao mapea...
+  GPT-4-turbo: C=5.887, D=0.752
+  One-shot:    C=5.776, D=0.667
+  Arquivo sintético: 88_ult4657u111_saida.json
+  Arquivo one-shot:  43_ult4657u111_saida.json
+  Comando sintético: No mundo contemporâneo, a evolução tecnológica e a globalização têm impactado profundamente as forma...
+  Comando one-shot:  O uso da língua portuguesa envolve regras gramaticais que permitem expressar ideias de forma clara e...
+
+PAR 135:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): Ao nos encontrarmos em uma conversa de nosso cotidiano, há pouca preocupação e quase nenhum respaldo...
+  GPT-4-turbo: C=5.555, D=0.697
+  One-shot:    C=5.690, D=0.650
+  Arquivo sintético: 99_ult4657u122_saida.json
+  Arquivo one-shot:  54_ult4657u122_saida.json
+  Comando sintético: A língua portuguesa, oficial no Brasil, é rica em regras gramaticais e variações regionais que refle...
+  Comando one-shot:  A comunicação é um aspecto essencial da vida social, e pode ocorrer de forma oral ou escrita, buscan...
+
+PAR 136:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): A língua portuguesa é, sem dúvida, uma das línguas mais complexas existentes hoje.Consequentemente, ...
+  GPT-4-turbo: C=5.282, D=0.662
+  One-shot:    C=5.300, D=0.687
+  Arquivo sintético: 92_ult4657u115_saida.json
+  Arquivo one-shot:  47_ult4657u115_saida.json
+  Comando sintético: O impacto da linguagem informal nas redes sociais e seu efeito na preservação da língua portuguesa f...
+  Comando one-shot:  A língua portuguesa possui regras complexas que foram desenvolvidas para padronizar a comunicação en...
+
+PAR 137:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): Tanto se diz a respeito de "comunicações". Será tão errado assim comunicarmo-nos de forma inadequada...
+  GPT-4-turbo: C=1.000, D=0.667
+  One-shot:    C=5.791, D=0.669
+  Arquivo sintético: 89_ult4657u112_saida.json
+  Arquivo one-shot:  44_ult4657u112_saida.json
+  Comando sintético: 5 6 4 7 5 6
+  Comando one-shot:  A comunicação é um elemento central na vida em sociedade, permitindo que ideias, sentimentos e infor...
+
+PAR 138:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): A língua portuguesa, falada e escrita por nós brasileiros, é generosa em regras . Esta talvez seja u...
+  GPT-4-turbo: C=1.300, D=1.000
+  One-shot:    C=5.247, D=0.692
+  Arquivo sintético: 91_ult4657u114_saida.json
+  Arquivo one-shot:  46_ult4657u114_saida.json
+  Comando sintético: 3 4 5 6 7 8 9 10 11 12
+  Comando one-shot:  A língua portuguesa possui regras que foram criadas para unificar a comunicação e facilitar a compre...
+
+PAR 139:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): Erros de gramática são muito freqüentes em nosso dia-a-dia, quem nunca trocou um "x" por um "ch"? Po...
+  GPT-4-turbo: C=5.493, D=0.667
+  One-shot:    C=5.415, D=0.662
+  Arquivo sintético: 93_ult4657u116_saida.json
+  Arquivo one-shot:  48_ult4657u116_saida.json
+  Comando sintético: A influência das regras gramaticais na comunicação efetiva e na integração cultural. A norma padrão ...
+  Comando one-shot:  A gramática tem a função de padronizar a língua, garantindo clareza e uniformidade na comunicação en...
+
+PAR 140:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): O homem consegue viver em sociedade porque há regras claras de convivência, assim evita-se o caos. D...
+  GPT-4-turbo: C=5.710, D=0.688
+  One-shot:    C=5.573, D=0.655
+  Arquivo sintético: 100_ult4657u123_saida.json
+  Arquivo one-shot:  55_ult4657u123_saida.json
+  Comando sintético: A evolução da língua portuguesa e os desafios da educação linguística no Brasil. A língua portuguesa...
+  Comando one-shot:  Viver em sociedade depende do respeito a regras de convivência que evitam o caos e orientam comporta...
+
+PAR 141:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): A língua portuguesa possui uma grande variedade de normas e regras que (teoricamente) devem ser obed...
+  GPT-4-turbo: C=1.273, D=0.909
+  One-shot:    C=5.853, D=0.700
+  Arquivo sintético: 84_ult4657u107_saida.json
+  Arquivo one-shot:  39_ult4657u107_saida.json
+  Comando sintético: 0 1 9 11 3 4 5 7 8 10 11
+  Comando one-shot:  A língua portuguesa é marcada por uma grande variedade de normas e regras que orientam a comunicação...
+
+PAR 142:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): A gramática tem sidovítima de constantes mutações. Palavras cada vez mais vão encurtando e tentando ...
+  GPT-4-turbo: C=5.716, D=0.636
+  One-shot:    C=5.803, D=0.705
+  Arquivo sintético: 90_ult4657u113_saida.json
+  Arquivo one-shot:  45_ult4657u113_saida.json
+  Comando sintético: A constante evolução da língua portuguesa e seu impacto na comunicação contemporânea A língua portug...
+  Comando one-shot:  A língua portuguesa é dinâmica e passa por constantes mudanças, incorporando novas palavras e abrevi...
+
+PAR 143:
+  Título (Sintético): A gramática facilita ou dificulta a comunicação?
+  Título (One-shot):  A gramática facilita ou dificulta a comunicação?
+  Redação (trecho): A língua falada ou escrita é um bem coletivo,um legado social, vivo e dinâmico , através do qual as ...
+  GPT-4-turbo: C=1.000, D=0.714
+  One-shot:    C=5.552, D=0.640
+  Arquivo sintético: 98_ult4657u121_saida.json
+  Arquivo one-shot:  53_ult4657u121_saida.json
+  Comando sintético: 0 1 2 3 2 3 4
+  Comando one-shot:  A língua, falada ou escrita, é um patrimônio coletivo e um legado social, por meio do qual experiênc...
+
+PAR 144:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): Atualmente temos como nossos herois os EUA . Creio que pelo fato de eles terem uma grande influência...
+  GPT-4-turbo: C=5.877, D=0.703
+  One-shot:    C=5.948, D=0.721
+  Arquivo sintético: 133_ult4657u35_saida.json
+  Arquivo one-shot:  67_ult4657u35_saida.json
+  Comando sintético: A influência cultural dos Estados Unidos no imaginário global: heróis e vilões na mídia Em um mundo ...
+  Comando one-shot:  Desde a Antiguidade, as sociedades constroem a figura do herói como símbolo de coragem, justiça e es...
+
+PAR 145:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): Passamos uma parte de nossa infância, sentados à frente da TV, vendo nossos heróis favoritos salvand...
+  GPT-4-turbo: C=6.435, D=0.765
+  One-shot:    C=5.675, D=0.730
+  Arquivo sintético: 125_ult4657u26_saida.json
+  Arquivo one-shot:  59_ult4657u26_saida.json
+  Comando sintético: Na sociedade contemporânea, frequentemente enfrentamos desafios complexos como a violência e a desig...
+  Comando one-shot:  Desde a infância, somos influenciados por histórias e mídias que apresentam heróis como agentes capa...
+
+PAR 146:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): Desde pequenos aprendemos a acreditar em heróis com os desenhos que entram em nossos lares através d...
+  GPT-4-turbo: C=5.520, D=0.696
+  One-shot:    C=5.775, D=0.689
+  Arquivo sintético: 124_ult4657u25_saida.json
+  Arquivo one-shot:  58_ult4657u25_saida.json
+  Comando sintético: A esperança em figuras heroicas e a realidade da ação cívica no Brasil Desde a infância, muitas pess...
+  Comando one-shot:  Desde a infância, somos estimulados a acreditar em heróis, muitas vezes através de desenhos e histór...
+
+PAR 147:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): Violência, insegurança: medo! Diversosfatores atormentam a sociedade moderna. Existirá, talvez, uma ...
+  GPT-4-turbo: C=6.128, D=0.731
+  One-shot:    C=5.744, D=0.712
+  Arquivo sintético: 137_ult4657u39_saida.json
+  Arquivo one-shot:  71_ult4657u39_saida.json
+  Comando sintético: A relação entre cidadania ativa e responsabilidade governamental na resolução de problemas sociais. ...
+  Comando one-shot:  A violência, a desigualdade social e a sensação de insegurança têm gerado, na sociedade contemporâne...
+
+PAR 148:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): O super-herói pode ser entendido como um estereótipo de uma nação, com os melhores valores por ela d...
+  GPT-4-turbo: C=5.392, D=0.746
+  One-shot:    C=6.226, D=0.730
+  Arquivo sintético: 126_ult4657u27_saida.json
+  Arquivo one-shot:  60_ult4657u27_saida.json
+  Comando sintético: A construção de heróis nacionais e seu impacto na identidade e esperança de um povo. Ao longo da his...
+  Comando one-shot:  Desde tempos antigos, diferentes culturas criaram heróis como símbolos de virtude e coragem, capazes...
+
+PAR 149:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): O Brasil está passando por um longoperíodo de tragédia e violência, onde as pessoas têm medo de sair...
+  GPT-4-turbo: C=1.000, D=0.714
+  One-shot:    C=5.588, D=0.716
+  Arquivo sintético: 132_ult4657u33_saida.json
+  Arquivo one-shot:  66_ult4657u33_saida.json
+  Comando sintético: 1 5 6 7 4 5 6
+  Comando one-shot:  Desde tempos remotos, os heróis ocupam um lugar central na imaginação humana, simbolizando coragem, ...
+
+PAR 150:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): Nobre, acima das desigualdades e falcatruas do próprio homem. Esse herói ninguém vê fantasiado por a...
+  GPT-4-turbo: C=4.586, D=0.628
+  One-shot:    C=5.779, D=0.667
+  Arquivo sintético: 122_ult4657u23_saida.json
+  Arquivo one-shot:  56_ult4657u23_saida.json
+  Comando sintético: Nobre, acima das desigualdades e falcatruas do próprio homem. Esse herói ninguém vê fantasiado por a...
+  Comando one-shot:  Em um mundo marcado por conflitos globais, desigualdades sociais e desafios ambientais, é comum que ...
+
+PAR 151:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): Diantedas aflições dos problemas que vivenciamos no mundo de hoje, repleto de desigualdades, violênc...
+  GPT-4-turbo: C=5.500, D=0.843
+  One-shot:    C=5.840, D=0.634
+  Arquivo sintético: 140_ult4657u42_saida.json
+  Arquivo one-shot:  74_ult4657u42_saida.json
+  Comando sintético: Em um mundo marcado por desafios contínuos e crises diversas, a figura do herói, seja real ou fictíc...
+  Comando one-shot:  Em meio às dificuldades e desigualdades do mundo contemporâneo, muitas pessoas buscam inspiração e m...
+
+PAR 152:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): A necessidade em acreditar em heróis se dá quando estamos diante de algum problema e devido à intens...
+  GPT-4-turbo: C=5.404, D=0.719
+  One-shot:    C=5.637, D=0.713
+  Arquivo sintético: 134_ult4657u36_saida.json
+  Arquivo one-shot:  68_ult4657u36_saida.json
+  Comando sintético: Na sociedade contemporânea, a figura do herói é frequentemente idealizada como a solução para proble...
+  Comando one-shot:  Ao longo da história, a figura do herói tem representado a esperança da humanidade diante das advers...
+
+PAR 153:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): Vivemos em um mundo conturbado, repleto de violências e desigualdades sociais, que levam o ser human...
+  GPT-4-turbo: C=6.000, D=0.766
+  One-shot:    C=5.549, D=0.704
+  Arquivo sintético: 127_ult4657u28_saida.json
+  Arquivo one-shot:  61_ult4657u28_saida.json
+  Comando sintético: A busca por figuras heroicas na sociedade contemporânea e seus impactos no comportamento e esperança...
+  Comando one-shot:  Desde tempos remotos, as sociedades criam e reverenciam figuras heroicas como símbolos de esperança ...
+
+PAR 154:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): O Brasil é um país muito diversificado , em todos os sentidos . Podemos citar a diversidade decultur...
+  GPT-4-turbo: C=5.925, D=0.726
+  One-shot:    C=5.529, D=0.680
+  Arquivo sintético: 128_ult4657u29_saida.json
+  Arquivo one-shot:  62_ult4657u29_saida.json
+  Comando sintético: O Brasil, conhecido por sua vasta diversidade natural e cultural, enfrenta desafios significativos q...
+  Comando one-shot:  O Brasil é reconhecido por sua diversidade cultural, religiosa e natural, características que reflet...
+
+PAR 155:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): No mundo em que vivemos, sabemos que o capitalismo selvagem tem cada vez mais adeptos. Isso traz vár...
+  GPT-4-turbo: C=5.424, D=0.639
+  One-shot:    C=5.457, D=0.704
+  Arquivo sintético: 131_ult4657u32_saida.json
+  Arquivo one-shot:  65_ult4657u32_saida.json
+  Comando sintético: A busca por figuras heroicas na sociedade contemporânea e suas implicações éticas e sociais. Na atua...
+  Comando one-shot:  Desde os primeiros mitos da humanidade, a figura do herói tem representado a coragem, a justiça e a ...
+
+PAR 156:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): Getúlio! Juscelino! Lula! Ao perguntar quem seria o verdadeiro herói brasileiro são esses os três no...
+  GPT-4-turbo: C=5.764, D=0.715
+  One-shot:    C=5.657, D=0.662
+  Arquivo sintético: 130_ult4657u31_saida.json
+  Arquivo one-shot:  64_ult4657u31_saida.json
+  Comando sintético: A construção de heróis na política brasileira e suas implicações para a sociedade. Na história do Br...
+  Comando one-shot:  Desde a Antiguidade, a humanidade cria e admira figuras heroicas que simbolizam força, coragem e jus...
+
+PAR 157:
+  Título (Sintético): A necessidade de crer em heróis
+  Título (One-shot):  A necessidade de crer em heróis
+  Redação (trecho): Os super-heróis dos quadrinhos existem em função das outras pessoas, desistem dos sonhos pessoais pa...
+  GPT-4-turbo: C=6.167, D=0.744
+  One-shot:    C=5.804, D=0.770
+  Arquivo sintético: 136_ult4657u38_saida.json
+  Arquivo one-shot:  70_ult4657u38_saida.json
+  Comando sintético: Na sociedade contemporânea, figuras como policiais e bombeiros são frequentemente elevadas ao status...
+  Comando one-shot:  Desde os mitos antigos até as produções cinematográficas contemporâneas, a figura do herói tem sido ...
+
+PAR 158:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): O mundo inteiro vem acompanhando as cenas de violência policial e vandalismo que ocorrem em meio às ...
+  GPT-4-turbo: C=5.569, D=0.686
+  One-shot:    C=5.574, D=0.574
+  Arquivo sintético: 178_treinamento-para-a-paz_saida.json
+  Arquivo one-shot:  93_treinamento-para-a-paz_saida.json
+  Comando sintético: Em contextos de manifestações públicas, a atuação das forças policiais frequentemente suscita debate...
+  Comando one-shot:  A liberdade de expressão e o direito de manifestação pacífica são garantias fundamentais previstas n...
+
+PAR 159:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): A sociedade é o ambiente em que vivemos, visto que somos personagens coadjuvantes para quese haja ha...
+  GPT-4-turbo: C=5.389, D=0.649
+  One-shot:    C=5.872, D=0.780
+  Arquivo sintético: 171_manifestantes-x-policiais-expressao-ou-repressao_saida.json
+  Arquivo one-shot:  86_manifestantes-x-policiais-expressao-ou-repressao_saida.json
+  Comando sintético: A relação entre cidadãos e forças policiais sempre foi um tema de debate intenso na sociedade brasil...
+  Comando one-shot:  A convivência em sociedade requer regras e mecanismos de supervisão para garantir um ambiente seguro...
+
+PAR 160:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): Todos sabem que no Brasil, há tempos,observa-se, a observa-se a exclusão social dos moradores das pe...
+  GPT-4-turbo: C=5.793, D=0.690
+  One-shot:    C=5.810, D=0.722
+  Arquivo sintético: 173_os-tenis-idealizados_saida.json
+  Arquivo one-shot:  88_os-tenis-idealizados_saida.json
+  Comando sintético: A dinâmica dos espaços públicos como palco de manifestações sociais e a resposta das autoridades. Na...
+  Comando one-shot:  No Brasil, movimentos recentes de jovens, como os rolezinhos, chamam atenção para a exclusão social ...
+
+PAR 161:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): E já dizia a filosofia, o homem é um ser singular, autônomo, pensante, original, motivável e princip...
+  GPT-4-turbo: C=6.094, D=0.729
+  One-shot:    C=5.592, D=0.704
+  Arquivo sintético: 169_imediata_saida.json
+  Arquivo one-shot:  84_imediata_saida.json
+  Comando sintético: A liberdade de expressão é um direito fundamental em sociedades democráticas, permitindo aos cidadão...
+  Comando one-shot:  Manifestações são uma forma de expressão social e política, permitindo que cidadãos reivindiquem dir...
+
+PAR 162:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): As manifestações se tornaram comuns no atual cenário da sociedade brasileira. São vários os grupos q...
+  GPT-4-turbo: C=5.404, D=0.657
+  One-shot:    C=5.730, D=0.745
+  Arquivo sintético: 174_policia-repressora-ou-pacificadora_saida.json
+  Arquivo one-shot:  89_policia-repressora-ou-pacificadora_saida.json
+  Comando sintético: As manifestações se tornaram comuns no atual cenário da sociedade brasileira. São vários os grupos q...
+  Comando one-shot:  As manifestações têm se tornado cada vez mais frequentes no Brasil, reunindo cidadãos para reivindic...
+
+PAR 163:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): O gigante acordou, este esse é o tema dado aos movimentos brasileiro que levaram milhares de pessoas...
+  GPT-4-turbo: C=5.828, D=0.742
+  One-shot:    C=5.550, D=0.686
+  Arquivo sintético: 163_a-policia-se-excede-contra-os-manifestantes-ou-cumpre-seu-papel_saida.json
+  Arquivo one-shot:  78_a-policia-se-excede-contra-os-manifestantes-ou-cumpre-seu-papel_saida.json
+  Comando sintético: Os movimentos sociais desempenham um papel crucial no desenvolvimento democrático e na luta por dire...
+  Comando one-shot:  Movimentos de protesto no Brasil, como os de 2013, colocam em evidência o papel da polícia em situaç...
+
+PAR 164:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): O principal objetivo de uma república é a democracia, não uma democracia puramente constitucional , ...
+  GPT-4-turbo: C=5.895, D=0.692
+  One-shot:    C=5.636, D=0.663
+  Arquivo sintético: 161_a-democracia-mascarada-por-interesses_saida.json
+  Arquivo one-shot:  76_a-democracia-mascarada-por-interesses_saida.json
+  Comando sintético: A democracia, em sua essência, busca promover a igualdade e a justiça social, contudo, sua implement...
+  Comando one-shot:  A democracia plena exige equilíbrio entre os direitos individuais e a manutenção da ordem social, pe...
+
+PAR 165:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): A polícia, em um estado democrático como é o caso do Brasil, desempenha um papel muito importante: o...
+  GPT-4-turbo: C=5.702, D=0.669
+  One-shot:    C=5.805, D=0.669
+  Arquivo sintético: 162_a-inseguranca-publica_saida.json
+  Arquivo one-shot:  77_a-inseguranca-publica_saida.json
+  Comando sintético: O papel das forças policiais em democracias: entre a garantia de segurança e a violação de direitos....
+  Comando one-shot:  Em uma democracia, a polícia desempenha um papel fundamental no controle social, garantindo a ordem,...
+
+PAR 166:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): No meio Desde o meio do ano de 2013, até hoje, no início de 2014, o Brasil, principalmente as nas ca...
+  GPT-4-turbo: C=1.000, D=1.000
+  One-shot:    C=5.763, D=0.712
+  Arquivo sintético: 165_atos-de-selvageria_saida.json
+  Arquivo one-shot:  80_atos-de-selvageria_saida.json
+  Comando sintético: 0 1 2 3 4 5
+  Comando one-shot:  Desde 2013, o Brasil tem vivenciado diversas manifestações em suas capitais, com cidadãos reivindica...
+
+PAR 167:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): A função de autoridade policial implica normalmente a aplicação da lei, a proteção das pessoas e da ...
+  GPT-4-turbo: C=5.725, D=0.711
+  One-shot:    C=5.628, D=0.655
+  Arquivo sintético: 167_despreparacao_saida.json
+  Arquivo one-shot:  82_despreparacao_saida.json
+  Comando sintético: A manutenção da ordem pública e a proteção da integridade física dos cidadãos constituem algumas das...
+  Comando one-shot:  A função da polícia envolve proteger pessoas e propriedades, aplicar a lei e manter a ordem pública,...
+
+PAR 168:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): As manifestações de junho do ano passado (2013) tiveram enorme importância no sentido de relembrar o...
+  GPT-4-turbo: C=5.258, D=0.719
+  One-shot:    C=6.187, D=0.707
+  Arquivo sintético: 170_ja_saida.json
+  Arquivo one-shot:  85_ja_saida.json
+  Comando sintético: O papel da Polícia Militar no Brasil e sua relação com os direitos civis tem sido um tema de debate ...
+  Comando one-shot:  Manifestações públicas são um instrumento de expressão social e política, permitindo que cidadãos re...
+
+PAR 169:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): Nesses últimos meses tem se registrado uma proliferação de manifestações,a qual tem as quais têm tid...
+  GPT-4-turbo: C=6.118, D=0.736
+  One-shot:    C=5.704, D=0.693
+  Arquivo sintético: 166_definicao_saida.json
+  Arquivo one-shot:  81_definicao_saida.json
+  Comando sintético: Em uma sociedade democrática, as manifestações são formas legítimas de expressão popular. Contudo, d...
+  Comando one-shot:  Nos últimos meses, o Brasil tem registrado um aumento de manifestações sociais voltadas à busca por ...
+
+PAR 170:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): Naçõestem têm se levantado com o objetivo de por fim a governos autoritários e ausentes. Manifestaçõ...
+  GPT-4-turbo: C=5.887, D=0.748
+  One-shot:    C=5.549, D=0.572
+  Arquivo sintético: 176_sem-titulo-_saida.json
+  Arquivo one-shot:  91_sem-titulo-_saida.json
+  Comando sintético: As manifestações populares têm sido uma forma histórica de expressão do descontentamento social e bu...
+  Comando one-shot:  O direito à livre manifestação é um dos pilares da democracia brasileira, previsto na Constituição F...
+
+PAR 171:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): O povo tem perdido o medo de lutar por seus direitos e nãoserem ouvidos, sendo ser ouvido. Sendo ass...
+  GPT-4-turbo: C=5.727, D=0.671
+  One-shot:    C=5.810, D=0.580
+  Arquivo sintético: 177_todos-por-um_saida.json
+  Arquivo one-shot:  92_todos-por-um_saida.json
+  Comando sintético: Em uma sociedade democrática, as manifestações públicas são um direito fundamental para a expressão ...
+  Comando one-shot:  A liberdade de expressão e o direito de manifestação pacífica são garantias fundamentais previstas n...
+
+PAR 172:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): Os acontecimentos recentes na sociedade brasileira mostram que as revoluções e revoltas que se inici...
+  GPT-4-turbo: C=1.286, D=1.000
+  One-shot:    C=5.726, D=0.669
+  Arquivo sintético: 164_ate-onde-vai-o-limite-para-um-protesto_saida.json
+  Arquivo one-shot:  79_ate-onde-vai-o-limite-para-um-protesto_saida.json
+  Comando sintético: 0 1 2 4 10 13 3 5 6 7 8 9 11 12
+  Comando one-shot:  Movimentos de protesto no Brasil, iniciados em 2013, evidenciam o debate sobre o equilíbrio entre ma...
+
+PAR 173:
+  Título (Sintético): A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Título (One-shot):  A polícia se excede contra os manifestantes ou cumpre seu papel?
+  Redação (trecho): É de conhecimentopúblico, que público que a polícia tem se excedido em suas durante manifestações .D...
+  GPT-4-turbo: C=5.920, D=0.750
+  One-shot:    C=5.678, D=0.678
+  Arquivo sintético: 168_excesso-de-autoridade_saida.json
+  Arquivo one-shot:  83_excesso-de-autoridade_saida.json
+  Comando sintético: A atuação policial em manifestações públicas e os limites entre segurança e abuso de autoridade. Fre...
+  Comando one-shot:  A atuação da polícia em manifestações envolve o equilíbrio entre manter a ordem pública e proteger o...
+
+PAR 174:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): A educação alimentar deve virdede criança desde a infância , a exigência dos pais em relação aos hab...
+  GPT-4-turbo: C=5.515, D=0.717
+  One-shot:    C=5.869, D=0.719
+  Arquivo sintético: 216_tudo-comeca-quando-crianca_saida.json
+  Arquivo one-shot:  111_tudo-comeca-quando-crianca_saida.json
+  Comando sintético: A relação entre hábitos alimentares na infância e a saúde na vida adulta. Na sociedade contemporânea...
+  Comando one-shot:  A formação de hábitos alimentares saudáveis deve começar desde a infância, envolvendo família, escol...
+
+PAR 175:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): No Brasil, em 2012, está ocorrendo o a Rio+20, o tema aborda uma conferência internacional para disc...
+  GPT-4-turbo: C=6.185, D=0.800
+  One-shot:    C=6.289, D=0.738
+  Arquivo sintético: 215_responsabilidade-de-todos_saida.json
+  Arquivo one-shot:  110_responsabilidade-de-todos_saida.json
+  Comando sintético: A participação global em conferências sobre mudanças climáticas e a eficácia de acordos internaciona...
+  Comando one-shot:  O Brasil tem participado de conferências internacionais para discutir soluções sustentáveis e o futu...
+
+PAR 176:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): É comum encontrar crianças e jovens com doenças relacionadas a uma má alimentação, como, por exemplo...
+  GPT-4-turbo: C=4.978, D=0.742
+  One-shot:    C=5.568, D=0.614
+  Arquivo sintético: 201_alianca-entre-governo-e-familia_saida.json
+  Arquivo one-shot:  96_alianca-entre-governo-e-familia_saida.json
+  Comando sintético: A questão da alimentação inadequada e suas consequências na saúde pública no Brasil. Diante do cresc...
+  Comando one-shot:  A alimentação é um elemento essencial para o desenvolvimento humano e para a manutenção da saúde, se...
+
+PAR 177:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): O Ministério da Saúde pede ajudaa justiça à Justiça para que indústrias de alimento e refrigerantes ...
+  GPT-4-turbo: C=5.839, D=0.759
+  One-shot:    C=5.723, D=0.564
+  Arquivo sintético: 203_alimentar_saida.json
+  Arquivo one-shot:  98_alimentar_saida.json
+  Comando sintético: A obesidade infantil no Brasil: causas, consequências e estratégias de prevenção. Frente ao alarmant...
+  Comando one-shot:  A alimentação é um dos principais fatores determinantes da saúde e do bem-estar, especialmente na in...
+
+PAR 178:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): Diabetes, obesidade infantil, colesterol alto e problemas relacionados ao coração são alguns dostópi...
+  GPT-4-turbo: C=1.125, D=1.000
+  One-shot:    C=6.388, D=0.679
+  Arquivo sintético: 212_o-futuro-de-seus-filhos_saida.json
+  Arquivo one-shot:  107_o-futuro-de-seus-filhos_saida.json
+  Comando sintético: 0 3 4 2 7 8 9 10
+  Comando one-shot:  O aumento de doenças relacionadas à alimentação, como diabetes, obesidade infantil e colesterol alto...
+
+PAR 179:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): Podemos dizer que a responsabilidade dessa forma de alimentação é realmente dapropagando ou ate prop...
+  GPT-4-turbo: C=5.878, D=0.730
+  One-shot:    C=5.586, D=0.579
+  Arquivo sintético: 204_e-mais-facil-comer-o-problema-do-que-acabar-com-ele_saida.json
+  Arquivo one-shot:  99_e-mais-facil-comer-o-problema-do-que-acabar-com-ele_saida.json
+  Comando sintético: A influência da publicidade na alimentação infantil e suas consequências para a saúde pública. Na so...
+  Comando one-shot:  O aumento do consumo de alimentos ultraprocessados e o avanço da obesidade infantil têm despertado p...
+
+PAR 180:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): Pesquisas mostram que a população brasileira vem, gradativamente, alcançando melhores índices de exp...
+  GPT-4-turbo: C=5.556, D=0.629
+  One-shot:    C=6.169, D=0.568
+  Arquivo sintético: 206_em-busca-de-uma-vida-saudavel_saida.json
+  Arquivo one-shot:  101_em-busca-de-uma-vida-saudavel_saida.json
+  Comando sintético: O aumento da expectativa de vida no Brasil trouxe consigo uma série de desafios relacionados à saúde...
+  Comando one-shot:  Nos últimos anos, a expectativa de vida da população brasileira tem aumentado gradativamente, impuls...
+
+PAR 181:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): A obesidade é um dos grandes problemas de hoje em dia, e precisamos ficar conscientes dos males que ...
+  GPT-4-turbo: C=5.810, D=0.762
+  One-shot:    C=6.046, D=0.528
+  Arquivo sintético: 208_fast-food-da-morte_saida.json
+  Arquivo one-shot:  103_fast-food-da-morte_saida.json
+  Comando sintético: Diante do crescente índice de obesidade e doenças correlatas que afetam a população mundial, torna-s...
+  Comando one-shot:  O aumento da obesidade e de doenças relacionadas à alimentação tem se tornado um desafio relevante p...
+
+PAR 182:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): A escolha alimentar da população é um tema muito abordado no Brasil, devido aos sérios problemas lig...
+  GPT-4-turbo: C=6.099, D=0.719
+  One-shot:    C=5.997, D=0.543
+  Arquivo sintético: 207_escolha-alimentar-uma-responsabilidade-geral_saida.json
+  Arquivo one-shot:  102_escolha-alimentar-uma-responsabilidade-geral_saida.json
+  Comando sintético: A relação entre as escolhas alimentares e a saúde pública: um desafio multidimensional. As escolhas ...
+  Comando one-shot:  A alimentação da população brasileira tem sido alvo de atenção devido às consequências para a saúde ...
+
+PAR 183:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): Uma alimentação saudável é fundamental para uma boa qualidade de vida. Maus hábitos podem refletir f...
+  GPT-4-turbo: C=5.526, D=0.718
+  One-shot:    C=6.214, D=0.652
+  Arquivo sintético: 213_o-poder-de-influencia-na-escolha-alimentar_saida.json
+  Arquivo one-shot:  108_o-poder-de-influencia-na-escolha-alimentar_saida.json
+  Comando sintético: A influência da publicidade no consumo alimentar infantil e o papel das entidades reguladoras na pro...
+  Comando one-shot:  A alimentação saudável é essencial para garantir qualidade de vida e prevenir doenças como obesidade...
+
+PAR 184:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): Atualmente, para agradar a maioria das crianças é facil, bastaleva-las levá-las a lanchonetes em que...
+  GPT-4-turbo: C=5.109, D=0.690
+  One-shot:    C=5.721, D=0.602
+  Arquivo sintético: 202_alimentacao-tem-limite_saida.json
+  Arquivo one-shot:  97_alimentacao-tem-limite_saida.json
+  Comando sintético: O aumento da obesidade infantil nas últimas décadas é um desafio de saúde pública que afeta milhões ...
+  Comando one-shot:  O aumento da obesidade infantil é um fenômeno global que preocupa autoridades de saúde e especialist...
+
+PAR 185:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): Hoje em dia, nesse mundo globalizado, o tempo torna-se precioso. Muitas coisas para se fazer ao mesm...
+  GPT-4-turbo: C=1.471, D=1.000
+  One-shot:    C=6.251, D=0.601
+  Arquivo sintético: 210_nao-existem-culpados_saida.json
+  Arquivo one-shot:  105_nao-existem-culpados_saida.json
+  Comando sintético: 0 1 2 3 5 6 7 8 9 14 15 10 11 12 13 17 18
+  Comando one-shot:  O ritmo acelerado da vida moderna tem levado muitas pessoas a priorizarem a praticidade na hora das ...
+
+PAR 186:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): Os jovensda geração mais moderna das gerações mais recentes estão suscetíveis a qualquer novidade qu...
+  GPT-4-turbo: C=5.935, D=0.804
+  One-shot:    C=6.264, D=0.533
+  Arquivo sintético: 209_modernidade-um-prejuizo-a-saude_saida.json
+  Arquivo one-shot:  104_modernidade-um-prejuizo-a-saude_saida.json
+  Comando sintético: Na sociedade contemporânea, a alimentação das crianças e jovens tem sido profundamente influenciada ...
+  Comando one-shot:  O aumento de hábitos alimentares inadequados entre crianças e jovens tem se tornado uma preocupação ...
+
+PAR 187:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): A população obesa no Brasil vem crescendo consideravelmente nos últimos anos. Isso se deve à prolife...
+  GPT-4-turbo: C=5.876, D=0.753
+  One-shot:    C=6.061, D=0.625
+  Arquivo sintético: 211_o-cruel-jogo-da-trash-food-no-brasil-imediatista_saida.json
+  Arquivo one-shot:  106_o-cruel-jogo-da-trash-food-no-brasil-imediatista_saida.json
+  Comando sintético: A obesidade infantil é uma preocupação crescente no Brasil, influenciada fortemente pelo consumo de ...
+  Comando one-shot:  O aumento da obesidade no Brasil tem sido associado à popularização de redes de fast-food, cujo card...
+
+PAR 188:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): A indústria alimentícia, nos últimos anos, vem conquistando muito espaço na mídia brasileira, com os...
+  GPT-4-turbo: C=6.041, D=0.733
+  One-shot:    C=5.527, D=0.586
+  Arquivo sintético: 199_a-populacao-pede-socorro_saida.json
+  Arquivo one-shot:  94_a-populacao-pede-socorro_saida.json
+  Comando sintético: O consumo excessivo de fast-food e suas implicações na saúde pública No contexto contemporâneo, a pr...
+  Comando one-shot:  Nas últimas décadas, a alimentação tornou-se um tema central nas discussões sobre saúde pública e qu...
+
+PAR 189:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): A obesidade infantil tem aumentado cada vez mais no Brasil. Estatísticas alarmantes, como a reportad...
+  GPT-4-turbo: C=5.711, D=0.811
+  One-shot:    C=6.511, D=0.817
+  Arquivo sintético: 214_obesidade-infantil-quem-deve-combate-la_saida.json
+  Arquivo one-shot:  109_obesidade-infantil-quem-deve-combate-la_saida.json
+  Comando sintético: Nos últimos anos, a obesidade infantil emergiu como um problema de saúde pública crescente no Brasil...
+  Comando one-shot:  A obesidade infantil tem se tornado um problema crescente no Brasil, refletindo mudanças nos hábitos...
+
+PAR 190:
+  Título (Sintético): A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Título (One-shot):  A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  Redação (trecho): Pelo fato de um mau hábito alimentar atingir a todos direta ou indiretamente, o governo deve ser res...
+  GPT-4-turbo: C=5.730, D=0.748
+  One-shot:    C=5.564, D=0.630
+  Arquivo sintético: 200_a-quem-cabe-a-responsabilidade-sobre-a-escolha-alimentar-da-populacao_saida.json
+  Arquivo one-shot:  95_a-quem-cabe-a-responsabilidade-sobre-a-escolha-alimentar-da-populacao_saida.json
+  Comando sintético: A alimentação saudável é um pilar fundamental para a qualidade de vida e saúde pública. Diante disso...
+  Comando one-shot:  A alimentação é um dos fatores mais determinantes para a saúde e o bem-estar das pessoas, influencia...
+
+PAR 191:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): A grande produção de mercadorias não-duráveis e duráveis, proporcionala à demanda de consumo da soci...
+  GPT-4-turbo: C=6.078, D=0.767
+  One-shot:    C=5.184, D=0.670
+  Arquivo sintético: 240_antropicas_saida.json
+  Arquivo one-shot:  116_antropicas_saida.json
+  Comando sintético: O aumento exponencial da produção e consumo de bens tem levado a uma crescente geração de resíduos s...
+  Comando one-shot:  O aumento da produção de bens de consumo, tanto duráveis quanto não duráveis, tem resultado na geraç...
+
+PAR 192:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): O mundo atualesta está vivenciando um grande panorama em relação ao meio ambiente, vive-se a geração...
+  GPT-4-turbo: C=6.221, D=0.731
+  One-shot:    C=5.871, D=0.762
+  Arquivo sintético: 241_educacao-a-solucao-para-o-problema-ambiental_saida.json
+  Arquivo one-shot:  117_educacao-a-solucao-para-o-problema-ambiental_saida.json
+  Comando sintético: A sociedade contemporânea enfrenta um desafio crescente relacionado à gestão de resíduos gerados pel...
+  Comando one-shot:  O avanço tecnológico e científico trouxe conforto e praticidade, mas também provocou aumento no desc...
+
+PAR 193:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): Impulsionado e sustentado pela sociedade do consumo pós-revolução industrial, o problema do lixo no ...
+  GPT-4-turbo: C=5.629, D=0.763
+  One-shot:    C=5.903, D=0.708
+  Arquivo sintético: 248_o-monopolio-da-destruicao-monopolio-da-destruicao_saida.json
+  Arquivo one-shot:  124_o-monopolio-da-destruicao-monopolio-da-destruicao_saida.json
+  Comando sintético: Vivemos em uma era de consumo acelerado, onde a demanda por novos produtos e a substituição rápida d...
+  Comando one-shot:  Desde a Revolução Industrial, o avanço do consumo e da produção em massa tem provocado um aumento ex...
+
+PAR 194:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): Os materiais descartáveis não são problemas recentes na sociedade consumista, esses problemas já era...
+  GPT-4-turbo: C=5.642, D=0.836
+  One-shot:    C=6.162, D=0.713
+  Arquivo sintético: 252_salvando-o-planeta_saida.json
+  Arquivo one-shot:  128_salvando-o-planeta_saida.json
+  Comando sintético: A gestão dos resíduos sólidos representa um desafio crescente em sociedades consumistas modernas, on...
+  Comando one-shot:  A gestão adequada do lixo tornou-se um desafio central das sociedades contemporâneas, sendo diretame...
+
+PAR 195:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): Ora, vivemos num período marcado pela integração mundial, que denominamos de Globalização. Esta resu...
+  GPT-4-turbo: C=5.943, D=0.814
+  One-shot:    C=5.849, D=0.705
+  Arquivo sintético: 244_o-futuro-do-nosso-planeta_saida.json
+  Arquivo one-shot:  120_o-futuro-do-nosso-planeta_saida.json
+  Comando sintético: A globalização e o consumismo têm levado a um aumento significativo na produção e no descarte de res...
+  Comando one-shot:  O mundo contemporâneo, marcado pela globalização, apresenta um consumismo crescente que resulta em g...
+
+PAR 196:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): Com o avanço das novas tecnologias, o aumento acelerado da sociedade e a praticidade que o mundo atu...
+  GPT-4-turbo: C=5.171, D=0.733
+  One-shot:    C=5.338, D=0.669
+  Arquivo sintético: 247_o-lixo-e-suas-consequencias-na-sociedade_saida.json
+  Arquivo one-shot:  123_o-lixo-e-suas-consequencias-na-sociedade_saida.json
+  Comando sintético: O manejo de resíduos sólidos urbanos e a responsabilidade da sociedade na redução do impacto ambient...
+  Comando one-shot:  O aumento do consumo e o avanço das tecnologias têm intensificado a produção de resíduos sólidos nas...
+
+PAR 197:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): Após milhares de anos, a natureza se faz ouvir, pois não é mais aceitável a forma com que se explora...
+  GPT-4-turbo: C=5.924, D=0.783
+  One-shot:    C=5.840, D=0.672
+  Arquivo sintético: 239_a-sociedade-consumista-e-a-natureza_saida.json
+  Arquivo one-shot:  115_a-sociedade-consumista-e-a-natureza_saida.json
+  Comando sintético: No cenário contemporâneo, o aumento da produção industrial e o consumo acelerado têm levantado preoc...
+  Comando one-shot:  A exploração intensa dos recursos naturais e a produção em larga escala têm gerado volumes crescente...
+
+PAR 198:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): Volta e meia, a questão do lixo gerado pela população mundial édiscutido discutida pela imprensa e p...
+  GPT-4-turbo: C=5.745, D=0.716
+  One-shot:    C=5.735, D=0.667
+  Arquivo sintético: 246_o-lixo-como-solucao_saida.json
+  Arquivo one-shot:  122_o-lixo-como-solucao_saida.json
+  Comando sintético: A gestão de resíduos sólidos e a reciclagem como pilares para a sustentabilidade ambiental e econômi...
+  Comando one-shot:  O aumento do consumo nas últimas décadas trouxe consequências diretas para o meio ambiente, especial...
+
+PAR 199:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): A produção capitalista do mundo contemporâneo, influenciando a sociedade ao consumismo, traz consequ...
+  GPT-4-turbo: C=5.853, D=0.853
+  One-shot:    C=5.824, D=0.692
+  Arquivo sintético: 254_todo-ciclo-deve-ser-respeitado-o-do-lixo-tambem_saida.json
+  Arquivo one-shot:  130_todo-ciclo-deve-ser-respeitado-o-do-lixo-tambem_saida.json
+  Comando sintético: O aumento contínuo na produção de resíduos sólidos e seu inadequado descarte representam um desafio ...
+  Comando one-shot:  O modelo de produção e consumo contemporâneo contribui para a geração crescente de resíduos, que, se...
+
+PAR 200:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): Atualmente o lixo doméstico e industrial desempenha um papel muito grande na poluição mundial devido...
+  GPT-4-turbo: C=5.798, D=0.745
+  One-shot:    C=5.727, D=0.707
+  Arquivo sintético: 243_o-feitico-contra-o-feiticeiro_saida.json
+  Arquivo one-shot:  119_o-feitico-contra-o-feiticeiro_saida.json
+  Comando sintético: A gestão do lixo doméstico e industrial é uma questão crucial para a sustentabilidade ambiental. Dis...
+  Comando one-shot:  O lixo doméstico e industrial contribui significativamente para a poluição ambiental, afetando o sol...
+
+PAR 201:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): Desde asultimas últimas décadas, a sociedade contemporânea presencia um aumento gradativo na escala ...
+  GPT-4-turbo: C=5.157, D=0.741
+  One-shot:    C=6.108, D=0.764
+  Arquivo sintético: 237_a-necessidade-de-superacao-do-problema-do-lixo_saida.json
+  Arquivo one-shot:  113_a-necessidade-de-superacao-do-problema-do-lixo_saida.json
+  Comando sintético: Considerando o aumento da produção industrial e a mudança nos hábitos de consumo nas últimas décadas...
+  Comando one-shot:  A intensificação da produção industrial e a ampliação do consumo nas últimas décadas têm gerado gran...
+
+PAR 202:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): O mundocompletou passou a ter em 2011 sete bilhões de habitantes. Esse grande número de pessoas nos ...
+  GPT-4-turbo: C=5.930, D=0.761
+  One-shot:    C=5.684, D=0.722
+  Arquivo sintético: 250_os-verdadeiro-viloes_saida.json
+  Arquivo one-shot:  126_os-verdadeiro-viloes_saida.json
+  Comando sintético: Na sociedade contemporânea, a crescente produção de resíduos sólidos e seu manejo inadequado represe...
+  Comando one-shot:  O crescimento populacional e o avanço das tecnologias intensificaram a produção de resíduos no plane...
+
+PAR 203:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): A temática lixo é problema mundial. Os noticiários Ela está presente nos noticiários que frequenteme...
+  GPT-4-turbo: C=5.680, D=0.658
+  One-shot:    C=5.759, D=0.701
+  Arquivo sintético: 253_sem-titulo-_saida.json
+  Arquivo one-shot:  129_sem-titulo-_saida.json
+  Comando sintético: A gestão do lixo e a responsabilidade socioambiental Nos últimos anos, a gestão do lixo emergiu como...
+  Comando one-shot:  O lixo se apresenta como um problema global que afeta tanto o meio ambiente quanto a qualidade de vi...
+
+PAR 204:
+  Título (Sintético): A questão do lixo nas sociedades de consumo
+  Título (One-shot):  A questão do lixo nas sociedades de consumo
+  Redação (trecho): Todo ser humano produz dejetos de seja direta ou indiretamente . A questão da poluição é, de fato, o...
+  GPT-4-turbo: C=6.272, D=0.685
+  One-shot:    C=5.716, D=0.688
+  Arquivo sintético: 251_planeta-terra-a-lata-de-lixo-comunitaria_saida.json
+  Arquivo one-shot:  127_planeta-terra-a-lata-de-lixo-comunitaria_saida.json
+  Comando sintético: A contradição entre o avanço tecnológico e a persistência de problemas ambientais. Na sociedade cont...
+  Comando one-shot:  A poluição ambiental é um dos maiores desafios enfrentados pela humanidade contemporânea, resultado ...

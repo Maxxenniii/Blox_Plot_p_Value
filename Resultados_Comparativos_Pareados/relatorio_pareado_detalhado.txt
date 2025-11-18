@@ -1,0 +1,63 @@
+RELATÓRIO COMPARATIVO PARES CORRESPONDENTES
+============================================================
+
+Total de pares válidos: 7
+
+ESTATÍSTICAS GERAIS:
+------------------------------
+GPT-4-TURBO:
+  Complexidade média: 5.6655
+  Diversidade média: 0.7456
+
+GPT-4-TURBO-ONE-SHOT:
+  Complexidade média: 5.5878
+  Diversidade média: 0.6418
+
+DIFERENÇAS (One-shot - Standard):
+  Complexidade: -0.0778
+  Diversidade: -0.1037
+
+DETALHES DOS PARES:
+------------------------------
+
+PAR 1: A necessidade de crer em heróis
+  GPT-4-turbo: C=5.500, D=0.843
+  One-shot:    C=5.840, D=0.634
+  Arquivo sintético: 140_ult4657u42_saida.json
+  Arquivo one-shot:  74_ult4657u42_saida.json
+
+PAR 2: A polícia se excede contra os manifestantes ou cumpre seu papel?
+  GPT-4-turbo: C=5.569, D=0.686
+  One-shot:    C=5.574, D=0.574
+  Arquivo sintético: 178_treinamento-para-a-paz_saida.json
+  Arquivo one-shot:  93_treinamento-para-a-paz_saida.json
+
+PAR 3: A questão do lixo nas sociedades de consumo
+  GPT-4-turbo: C=5.853, D=0.853
+  One-shot:    C=5.824, D=0.692
+  Arquivo sintético: 254_todo-ciclo-deve-ser-respeitado-o-do-lixo-tambem_saida.json
+  Arquivo one-shot:  130_todo-ciclo-deve-ser-respeitado-o-do-lixo-tambem_saida.json
+
+PAR 4: A Aids não é mais a mesma? Por que diminuiu o medo da doença?
+  GPT-4-turbo: C=6.312, D=0.731
+  One-shot:    C=5.258, D=0.687
+  Arquivo sintético: 9_aids-doenca-fatal_saida.json
+  Arquivo one-shot:  9_condicoes-para-jovens-sem-medo_saida.json
+
+PAR 5: A quem cabe a responsabilidade sobre a escolha alimentar da população?
+  GPT-4-turbo: C=5.515, D=0.717
+  One-shot:    C=5.586, D=0.579
+  Arquivo sintético: 216_tudo-comeca-quando-crianca_saida.json
+  Arquivo one-shot:  99_e-mais-facil-comer-o-problema-do-que-acabar-com-ele_saida.json
+
+PAR 6: A gramática facilita ou dificulta a comunicação?
+  GPT-4-turbo: C=5.555, D=0.697
+  One-shot:    C=5.573, D=0.655
+  Arquivo sintético: 99_ult4657u122_saida.json
+  Arquivo one-shot:  55_ult4657u123_saida.json
+
+PAR 7: A energia nuclear é uma boa solução para o Brasil?
+  GPT-4-turbo: C=5.355, D=0.691
+  One-shot:    C=5.460, D=0.672
+  Arquivo sintético: 62_ult4657u83_saida.json
+  Arquivo one-shot:  36_ult4657u83_saida.json
